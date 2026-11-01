@@ -1,161 +1,161 @@
 # Paper Radar Digest
 
-## 1. AeroManip-VLA: Scalable Vision-Language-Action Learning for Aerial Manipulation with RL-Generated Demonstrations
-- Venue: arXiv
-- Published: 2026-09-29
-- Type: direct
-- Tags: drone, manipulation
-- Score: 0.86
-- Core insight: 把飞行稳定与抓取动作放进同一模拟闭环，才有可能规模化训练空中操作 VLA。
-- Problem frame: 空中抓取同时改变载荷与飞行动力学，实机示范昂贵，普通地面机械臂数据不能直接迁移。
-- First principles: 通过并行物理模拟降低采样成本，同时保留载荷感知控制和任务阶段的物理约束。
-- Mechanism: 低层载荷控制稳定飞行，RL 专家与规则组合生成抓取—运输—放置轨迹，事件标签筛除不安全或失败样本。
-- Boundary advanced: 建立了超过八万条专家轨迹的空中操作评测底座；尚未证明所训 VLA 在真实无人机上的泛化。
-- Old problem: 空中操作缺少可重复、可扩容且能定位失败阶段的数据和评测场。
-- Why it works: 并行模拟覆盖更多物体、起始状态和长时任务，阶段标签让模型错误不被单一成功率掩盖。
-- True novelty: 把飞行—机械臂耦合、RL 自动示范与长时任务诊断整合成同一空中 VLA 基准。
-- Evidence: 全文给出超过八万条 RL 生成轨迹，并比较模仿学习与 VLA 基线；实验主体在模拟环境。
-
-## 2. Toward Visually Realistic Simulation: A Benchmark for Evaluating Robot Manipulation in Simulation
-- Venue: arXiv
-- Published: 2026-05-07
-- Type: direct
-- Tags: manipulation
-- Score: 0.86
-- Core insight: 仿真评测是否预测实机，不只取决于几何正确，还强烈取决于材质与光照。
-- Problem frame: 低保真渲染改变策略所见的形状和空间线索，导致仿真排名不能可靠代表实机表现。
-- First principles: 保持操控任务不变而提高视觉成像保真度，隔离并检验视觉域差对策略排序的影响。
-- Mechanism: 用材质感知分割和检索构建 PBR 资产，再把高保真物体放入抓取、放置和长时任务场景。
-- Boundary advanced: 跨策略仿真—实机表现的平均 Pearson 相关达到 0.92；该结果限定在论文测试的策略和场景。
-- Old problem: 已有操作基准任务丰富，却因材质和阴影粗糙而误导策略选择。
-- Why it works: 真实感材质与光照恢复模型依赖的遮挡、边缘和空间线索，减少视觉域差。
-- True novelty: 先量化光照/材质误差，再用千余个 PBR 资产构建可重复的操作策略评测。
-- Evidence: 全文报告超过一千个 3D 资产，以及不同策略的仿真—实机比较；平均相关系数 0.92。
-
-## 3. Unlocking fast robotic locomotor propulsion through dynamic spine-leg synergy
+## 1. Gradient-interlayer–based flexible pressure sensors for high-performance robotic perception
 - Venue: Science Advances
-- Published: 2026-09-25
+- Published: 2026-10-23
 - Type: direct
-- Tags: locomotion
-- Score: 0.84
-- Core insight: 柔性脊柱不是附加关节，而是可重新定向地面反作用力并放大推进的身体动力学杠杆。
-- Problem frame: 小型四足机器人受电机扭矩与能耗限制，单靠更快摆腿难以同时增速和省能。
-- First principles: 把脊柱屈伸与腿部着地相位耦合，让同一驱动输入产生更有利的前向地面反作用力。
-- Mechanism: FLEXOR 的双关节耦合脊柱配合弹性腿，优化脊腿相位并放大有效输出扭矩。
-- Boundary advanced: 实体机器人实现更高速度和更低单位运输成本；作者用动力学模型检验多种形态与尺度。
-- Old problem: 柔性脊柱模仿常停留在形态复制，缺少解释何时、为何真正增加推进效率的实验。
-- Why it works: 脊柱储放能与姿态变化使足端作用力更偏向前进方向，而非只增加无效垂向冲击。
-- True novelty: 把最优脊腿协同从经验动作提升为可解释、可跨形态检验的推进机制。
-- Evidence: Science Advances 正式全文含 FLEXOR 实机、仿真与扩展动力学验证，比较速度和运输成本。
-
-## 4. High-resolution real-time mechanochromic tactile sensors
-- Venue: Science Advances
-- Published: 2026-07-03
-- Type: direct
-- Tags: manipulation
-- Score: 0.7275
-- Core insight: 让受压材料直接以结构色编码接触形变，可绕开触觉阵列密度与视觉重建时延的两难。
-- Problem frame: 阵列式敏感单元受布线与间距限制，普通视觉触觉虽精细却需耗时重建三维接触图。
-- First principles: 把局部机械应变直接映射成可成像的颜色变化，减少密集电读出和模型后处理。
-- Mechanism: 软硅胶中嵌入可拉伸的变色 Bragg 反射层，调节层厚以响应压力或应变。
-- Boundary advanced: 给出约 100 微米的接触形貌图，并展示实时读出；还需更广泛的机器人闭环应用验证。
-- Old problem: 高分辨率触觉往往牺牲响应速度、布线简洁性或计算开销。
-- Why it works: 接触致应变先在材料光学响应中完成空间编码，摄像头只需读取已形成的图样。
-- True novelty: 以材料结构色而非超密电极或深度学习超分辨率取得高分辨率实时触觉。
-- Evidence: 正式全文展示指尖、硬币与叶片的拓扑图，约 100 微米分辨率，并给出机器人手指示例。
-
-## 5. BeetleBot: An integrated bioinspired soft robot for multimodal sensing and adaptive interaction
-- Venue: Science Advances
-- Published: 2026-08-21
-- Type: direct
-- Tags: soft_robot, manipulation
+- Tags: humanoid, manipulation
 - Score: 0.73
-- Core insight: 软机器人的适应性来自驱动、触觉、视觉与人机输入的系统集成，而非单个软材料性能。
-- Problem frame: 传统软体机器人常把执行、感知和控制分拆，模块连接反而破坏轻量化与闭环能力。
-- First principles: 在同一可制造机体内缩短传感—决策—动作链路，降低外部设备依赖。
-- Mechanism: 液晶弹性体电热肌肉驱动腿和夹爪，柔性电路独立控制，视觉/触觉与可穿戴应变贴片提供反馈。
-- Boundary advanced: 展示地形行走、物体识别与手势交互；未证明复杂开放世界任务中的长期自主性。
-- Old problem: 软机器人的漂亮单项动作难转化为同时可走、可感、可抓的整机。
-- Why it works: 模块化驱动与多模态传感在同一身体中协同，反馈可直接调节运动和交互。
-- True novelty: 把可扩展增材制造、软驱动、柔性电路和多模态反馈集成成甲虫式整机平台。
-- Evidence: 正式全文展示实体 BeetleBot 的地形导航、识别与无线手势控制。
+- Core insight: 用独立的梯度网格夹层调节接触面积随压力的增长，再把四象限触觉信号用于判断力方向、物体与装配阻力。
+- Problem frame: 柔性压力传感器常难兼顾灵敏度、量程和线性；机器人还需要区分法向压力与切向作用，才能在视觉遮挡时作出接触决策。
+- First principles: 输出同时受材料界面响应与实际接触面积控制。将接触几何放在可独立设计的夹层，可分开调节宏观受力过程与微观电学响应。
+- Mechanism: 梯度孔径网格让电极与离子凝胶在加载时逐步接触；四象限单元通过差分响应感知三轴力。触觉经采集与识别后，触发机械手释放、停机或回退。
+- Boundary advanced: 从单点压力读数推进到三轴接触感知及机器人验证。盲孔实验展示的是识别受阻后停机回退与对准后释放，未展示在任意倾斜孔内自主搜索并完成装配。
+- Old problem: 靠改造功能层提升量程，往往增加工艺复杂度；只有视觉轮廓又无法确定盲孔内部是否存在阻挡。
+- Why it works: 渐进接触缓解早期饱和；多通道受力模式提供方向信息，进而把“接触到了”转化为“该释放还是停止”的控制依据。
+- True novelty: 新意是独立梯度夹层与四象限结构的结合，机器人任务则说明传感信号能进入真实决策链。
+- Evidence: 全文覆盖 14 类物体识别、12 类织物辨识、加水载荷变化、人机交接和三种形状盲孔装配。织物分类为 80/20 随机划分下 99.72%，不等同未知环境泛化；四通道优于单通道对照。10 月 23 日正式发表。
 
-## 6. Evolutionary diversification via modular compliance for self-reconfigurable continuum robots
-- Venue: Science Advances
-- Published: 2026-08-19
+## 2. Structural bias enables reliable sim-to-real transfer in reinforcement learning for robot swarms
+- Venue: Science Robotics
+- Published: 2026-10-21
 - Type: direct
-- Tags: continuum, manipulation
-- Score: 0.8075
-- Core insight: 把柔顺性内置到可重构模块，少量模块就能在多种形态间兼顾移动与操作。
-- Problem frame: 刚性模块功能密度低、对接方向受限，增大模块数并不自然带来丰富行为。
-- First principles: 让每节连续体骨架既可形变又可对接，把构形自由度从离散连接扩展到连续变形。
-- Mechanism: 模块结合柔性骨架和双夹爪，几何—拓扑规划把重构拆成抓取/释放和连续弯曲动作。
-- Boundary advanced: 实体平台完成在线自重构并切换滚动、蠕动、爬行、四足行走和多节操作。
-- Old problem: 自重构机器人常能换形，却难在换形后保持实用的移动—操作能力。
-- Why it works: 柔顺段容纳多方向接触并扩大可达构形，形态条件步态库让每种构形有对应控制。
-- True novelty: 用模块级柔顺性统一跨物种形态、自动重构与 loco-manipulation，而非分别造专用机器人。
-- Evidence: Science Advances 正式全文给出硬件在线重构和多形态运动/操作实验。
+- Tags: swarm_robot
+- Score: 0.685
+- Core insight: 让强化学习选择可解释的感知—运动行为模块，可以比直接输出轮速更可靠地把机器人群体策略从仿真搬到实物。
+- Problem frame: 仿真中奖励很高的群体控制器，可能依赖细小的传感或执行误差。一到真实机器人，这些隐性依赖就使协调失效。
+- First principles: 策略的自由度决定了它能利用多少仿真细节。约束动作空间会牺牲部分表达能力，却可能降低过拟合和跨平台执行误差。
+- Mechanism: SwarmACB 将探索、停止、趋光、避光、吸引和排斥定义为底层模块，由学习策略仲裁。研究逐步比较感知输入、网络容量及短期记忆的影响，实机运行仍由局部传感器与邻居信息驱动。
+- Boundary advanced: 把结构偏置作为实机迁移的重要设计变量。证据限于 e-puck、既定模块和五类群体任务；更自由的任务或不同机器人仍需检验。
+- Old problem: 连续动作策略可能通过精细轮速调整利用模拟器特性，仿真排名因此不能直接代表实机可靠性。
+- Why it works: 底层模块吸收执行层的细节，学习器集中于较稳定的高层决策；较小输入与网络进一步限制对不可靠线索的依赖。
+- True novelty: 新意是对模块化动作、输入约束、容量和记忆进行系统比较，解释“结构约束怎样改变迁移”，而非仅报告某个更高奖励的 RL 模型。
+- Evidence: 20 台 e-puck、五种任务，五种 CASA 方法合计 250 次真实机器人运行，比较训练、仿真与实机表现；部分传统对照引用相同任务的既有结果。实验显示模块仲裁的迁移更稳健，但训练预算并非所有方法完全相同。10 月 21 日正式发表。
 
-## 7. Twirlbot: Tumbleweed-inspired rolling robot
+## 3. Programmable robotic textile with closed-loop self-sensing and active actuation
 - Venue: Science Advances
-- Published: 2026-05-01
+- Published: 2026-10-02
 - Type: direct
 - Tags: hard_to_instrument
-- Score: 0.7775
-- Core insight: 把光响应与滚动稳定性编码在风滚草式球形编织结构中，可用环境光驱动无系绳运动。
-- Problem frame: 传统全向球形机器人依靠机载电源和复杂控制，增加质量、成本与故障点。
-- First principles: 利用双层光活性材料产生非对称形变，让重心与接触力随光照自动循环。
-- Mechanism: 光活性/被动双层条带编织中空球壳，在恒定光照下自阴影导致连续滚动和转向。
-- Boundary advanced: 实物展示全向滚动、爬坡、载物和自恢复；仍依赖适宜光照，非通用导航机器人。
-- Old problem: 环境能量驱动的无系绳机器人常运动方向单一，难穿越复杂地形。
-- Why it works: 球形外壳的几何对称性允许方向改变，光致局部弯曲不断打破对称以产生推进。
-- True novelty: 把材料驱动与风滚草式可滚动结构合为低成本、无内部电控的全向平台。
-- Evidence: 正式全文展示爬坡、载物、抗踩踏、抗风和形状恢复；作者报告成本低于既有无系绳机的十分之一。
+- Score: 0.5425
+- Core insight: 把形变、加热和电阻读出集成在同一根纤维中，用自感知信号持续调节织物驱动，而非仅让织物按预设程序收缩。
+- Problem frame: 可穿戴机器人若把传感器与执行器分别拼装，容易出现力学不匹配、接线负担和动态感知不稳。织物需要在变形时知道自己处于什么状态。
+- First principles: 闭环控制要求执行器的状态可观测。液态金属电阻随纤维几何变化，经过标定后可作为形变反馈，但温度、载荷和结构变化也需要纳入解释。
+- Mechanism: 液态金属芯兼作焦耳加热元件与电阻读出，液晶弹性体外鞘受热收缩；主动纤维与被动纱线交织。控制器采集电压电流、估计电阻，与设定值比较并经 MOSFET 调节加热，部分压力调节另用外置传感器。
+- Boundary advanced: 从纤维材料推进到织物级可穿戴反馈系统。验证集中于特定样机与小规模人体演示，热响应与隔热仍约束速度和应用；不能把“低电压”等同于无需评估的皮肤安全。
+- Old problem: 开环加热会随负载变化产生不同的形变和压力，单纯增加驱动力不能保证动作稳定。
+- Why it works: 执行与读出共用柔顺纤维，降低机械接口误差；反馈在达到目标后切换为间歇加热，并在载荷扰动后恢复目标状态。
+- True novelty: 价值是可编织的自感知—驱动集成与系统级闭环，而不是环境理解或自主导航。作为本体感知与柔性闭环的邻近阅读入选。
+- Evidence: 500 次循环表征、肘关节模型的角度维持与扰动恢复、姿态纠正、握持触发和压力调节演示。方法节人体演示为一名参与者，不能视作临床疗效试验。PDF 发表日期为 9 月 30 日，Crossref 期次日期为 10 月 2 日。
 
-## 8. NeuralFeels with neural fields: Visuotactile perception for in-hand manipulation
-- Venue: Science Robotics
-- Published: 2024-11-13
+## 4. Mitigating lateral sensing blind spots: A dual-segment bronchoscopic robot with a bioinspired skin
+- Venue: Science Advances
+- Published: 2026-10-09
+- Type: direct
+- Tags: none
+- Score: 0.5175
+- Core insight: 沿支气管镜机器人铺设仿生分布式力感知皮肤，把镜头看不到的侧向接触变成可反馈的安全控制量。
+- Problem frame: 前视内窥镜能看见前方，却难以测量器械侧壁与弯曲腔道的接触；这些盲区受力可能在推进过程中逐渐累积。
+- First principles: 碰撞安全需要知道接触位置和力的变化，单个末端传感器或前视图像不足以覆盖长柔性身体的分布式交互。
+- Mechanism: 借鉴蛇腹鳞片分布，在柔性器械上集成密度渐变的 64 通道 PVDF 薄膜，结合标定与伪力抑制定位侧向接触；当实验设定阈值被触发，系统降低送进速度并调整姿态。
+- Boundary advanced: 把细长柔性器械的侧向受力盲区纳入闭环。研究包含模型与离体猪肺，尚不是人体临床有效性证明；文中的受力阈值不应直接移作临床操作建议。
+- Old problem: 器械自身弯曲会产生伪力信号，多通道接线又容易增加直径、挤占功能通道，妨碍真实系统集成。
+- Why it works: 仿生密度分布兼顾不同部位的测量需求，薄膜与复用布线降低几何负担；区分器械形变与外部接触后，反馈才具有控制意义。
+- True novelty: 贡献是兼容器械结构的分布式受力感知，加上接触预警和主动调节，而不只是更灵敏的单个力传感器。
+- Evidence: 0–5 N 标定区间中各通道 R²>0.98、RMSE<0.145 N，响应约 8–10 ms；离体猪肺弯曲路径实验中，达到文中预设 5 N 阈值后减速至 2 mm/s 并调整姿态。PDF 正式日期为 10 月 7 日，Crossref 期次元数据记为 10 月 9 日。
+
+## 5. Cephalopod-inspired embodied camouflage system for simultaneous evasion of artificial and human visual perception
+- Venue: Nature Communications
+- Published: 2026-10-26
+- Type: direct
+- Tags: none
+- Score: 0.615
+- Core insight: 借鉴头足类的眼—脑—皮肤组织方式，把环境颜色、对抗纹理和实体显示校准接成动态伪装闭环。
+- Problem frame: 只骗检测器的纹理常在人眼看来很突兀；只模仿背景颜色又可能仍被机器发现。实体屏幕的视角色偏，还会破坏数字设计的效果。
+- First principles: 伪装效果取决于观察者实际接收的光学信号。颜色、纹理、显示器和视角共同决定可见性，因此优化目标必须包含实体显示过程。
+- Mechanism: 相机提取环境主色，优化器在该颜色集合内生成兼顾自然度和检测规避的纹理，模型车辆上的 OLED 执行显示；ColorNet 补偿视角色差，并结合模板匹配和在线优化更新图案。
+- Boundary advanced: 从静态数字图案推进到可随环境更新的实体系统。现有屏幕仅覆盖部分车身，复杂优化依赖 Wi-Fi 和远程 GPU；在线学习一轮约 2.5 分钟，并非全部计算均在车载端即时完成。
+- Old problem: 数字域最优图案落到屏幕上会变色，而对人眼自然与对检测器有效两个目标往往相互冲突。
+- Why it works: 主色约束控制视觉突兀程度，对抗目标压低检测响应，物理显示校准减少数字与实物之间的偏差；三个环节分别约束不同误差源。
+- True novelty: 值得关注的是联合优化与物理校准构成的感知—显示反馈系统。它没有提出导航策略，也未证明复杂环境下的自主避障。
+- Evidence: 全文有数字与实体模型车辆实验、多个已知及未见检测器比较，并邀请 107 名志愿者评价图像的背景融入程度。检测规避率和人类评分是两类指标；图像级评测不能直接外推为任意观察条件下的隐身。10 月 26 日正式发表。
+
+## 6. Bio-inspired decision making in robot swarms under biases
+- Venue: Nature Communications
+- Published: 2026-08-14
+- Type: direct
+- Tags: swarm_robot
+- Score: 0.48
+- Core insight: 机器人群体遇到冲突信息时，先撤销旧意见再重新承诺，可能比直接跟随邻居切换意见更快形成稳健共识。
+- Problem frame: 单个机器人的观测有限，通信还会混入顽固节点、独立采样偏差或被篡改消息。更多交流不一定形成可靠的集体感知。
+- First principles: 集体决策由信息更新规则决定。加入“未承诺”状态会改变群体动力学与稳定点，因此不能只以信息量或多数票解释结果。
+- Mechanism: 比较直接切换与蜜蜂启发的交叉抑制：接收冲突的社会信息时，后者先进入未承诺状态。统一模型刻画三类非社会影响，并用随机模拟、机器人仿真和物理 Kilobot 群体验证。
+- Boundary advanced: 在有偏信息下连接微观规则与集体决策速度、准确率和凝聚度。适度扰动有时有益，但更强偏差仍可导致错误一致或僵局；模型结论不等同任意密度与网络结构的保证。
+- Old problem: 理想无偏条件下有效的直接切换，遇到持续矛盾信息后可能只剩弱多数或长时间摇摆，使“到达阈值”看似正确却缺乏稳定共识。
+- Why it works: 未承诺状态打断错误意见的即时传播，抑制竞争意见并改变吸引域；所得速度与凝聚度优势仍需与准确率权衡。
+- True novelty: 新意是用统一动力学比较多种偏差来源，并把理论趋势带到实体群体；属于仿生集体感知与决策，并非新的单机器人定位算法。
+- Evidence: 包含均场模型、随机过程、二元及多选项机器人仿真，并以 50 台实体机器人复现代表性趋势。部分速度指标只统计时限内完成决策的运行，存在右删失。首次在线 8 月 14 日，页面另记排版版日期 9 月 14 日；本期标作较早延伸阅读。
+
+## 7. TAPNAV: Humanoid Navigation through Tactile Active Perception
+- Venue: arXiv
+- Published: 2026-10-07
+- Type: direct
+- Tags: humanoid
+- Score: 0.55
+- Core insight: 把触碰当成主动获取定位信息的动作，让人形机器人在没有视觉时也能决定何时探、往哪探、怎样继续走。
+- Problem frame: 没有相机或激光雷达时，里程计漂移会让机器人逐渐偏离地图。问题是如何在走向目标的同时，主动接触已知结构来约束自身位姿。
+- First principles: 运动会积累不确定性，接触则提供几何约束。最短路径未必最可靠：一条能接近可触表面的路线，可能比空旷捷径保留更多定位信息。
+- Mechanism: 双手触觉阵列将接触转换为观测；粒子滤波融合里程计、IMU 和接触结果。全局规划约束预测位姿不确定性，局部规划按期望信息增益选择探触方向，再由全身控制执行行走和接触。
+- Boundary advanced: 把物体层面的触觉主动感知扩展到办公室尺度的人形导航。边界是已知静态平面图、已知初始状态；规划还将信念近似为单峰高斯，尚未覆盖未知地图和多峰定位。
+- Old problem: 仅靠里程计会越走越偏；随机摸索或固定扫触虽然增加观测，却未必选择最有辨识力的位置和方向。
+- Why it works: 触到或未触到结构都会排除部分位姿假设；规划器显式比较探触的信息收益，使修正定位发生在后续运动仍可安全执行之前。
+- True novelty: 贡献是信念空间路线规划、信息驱动探触和人形全身执行的联合系统，而非单独更换触觉传感器。
+- Evidence: 全文 Table II：四张仿真地图共 80 次试验，TAPNAV 平均成功率 95%，仅里程计 22.5%，随机探触 77.5%；另有 Unitree G1 实机走廊、拐角等场景。95% 是仿真结果，不能写成实机总体成功率。本文为 10 月 7 日 arXiv 预印本。
+
+## 8. A Biophysically Detailed C. elegans Circuit as a Task-Agnostic Dynamical Core for Visually Robust Robot Manipulation
+- Venue: arXiv
+- Published: 2026-09-30
 - Type: direct
 - Tags: manipulation
-- Score: 0.7588
-- Core insight: 手中物体遮挡严重时，触觉不仅补充视觉，还能解除物体位姿估计的歧义。
-- Problem frame: 灵巧手抓持遮挡视觉且物体形状未知，仅视觉跟踪难同时估计位姿和几何。
-- First principles: 在接触处增加独立观测约束，以触觉接触面限制视觉可行解空间。
-- Mechanism: 在线神经场表示物体几何，位姿图联合优化视觉、触觉与本体感觉约束。
-- Boundary advanced: 未知物体重建 F 分数达 81%、平均位姿漂移 4.7 毫米；已知模型可降到 2.3 毫米。
-- Old problem: 已有手内感知多依赖已知物体和无遮挡相机视角。
-- Why it works: 接触信息在视觉被手指遮住时仍能定位局部表面，从而校正位姿图。
-- True novelty: 把在线神经几何学习与视觉—触觉图优化结合，并公开 70 次实验的 FeelSight 数据集。
-- Evidence: 仿真与实体灵巧手实验中，重遮挡条件下跟踪相对纯视觉最多改善 94%。
+- Score: 0.4575
+- Core insight: 保持线虫神经回路的连接和权重不变，只训练视觉与动作接口，测试生物约束的动态核心能否提供更稳健的机器人视觉控制。
+- Problem frame: 机器人策略容易把相机外观与动作绑定得过紧，光照、背景或物体位置变化就可能破坏行为。这里问的是：稳健性是否能部分来自控制核心的动力学。
+- First principles: 观测噪声怎样变成动作偏差，取决于状态演化规律。一个受约束的动态系统可以限制噪声在闭环中的扩散，而不只是扩大训练数据。
+- Mechanism: 四帧 RGB 经 CNN 编码为 15 维输入，注入含 136 个神经元、1901 个连接的固定生物物理回路；运动神经状态经 FiLM 与动作解码器输出八步动作块，执行四步后重新观测与规划。
+- Boundary advanced: 将生物回路先验用于异形态机械臂的视觉控制。真实机器人仅验证固定初始位姿下的推杯任务；每项任务的接口仍需训练，作者明确不声称未知任务零样本迁移。
+- Old problem: 一般循环网络也能提供时间记忆，因而必须排除“只要有递归就更稳健”或“接口更强”这类替代解释。
+- Why it works: 在相同接口下替换核心后，噪声轨迹分散和成功率恶化，支持特定回路动力学的作用；这是消融支持的解释，尚非对所有任务成立的普遍定律。
+- True novelty: 贡献是把固定生物回路与可训练接口分离，并通过核心替换消融定位稳健性来源。BAAIWorm 模型来自既有工作。
+- Evidence: 四个 MetaWorld 任务及噪声、光照、背景扰动；实机正常条件成功 18/20，四类扰动下为 15–16/20。另与 ACT、DP 及 MLP/LSTM/Transformer/储备池核心比较。小样本、有限任务且尚为 9 月 30 日预印本。
 
-## 9. Lateral flexion of a compliant spine improves motor performance in a bioinspired mouse robot
+## 9. MonoRace: Robust monocular AI for champion-level drone racing
 - Venue: Science Robotics
-- Published: 2023-12-20
+- Published: 2026-10-14
 - Type: direct
-- Tags: bioinspired, locomotion
-- Score: 0.7556
-- Core insight: 小型四足机器人的脊柱侧弯同时提供稳定性、步幅和转弯几何三个增益。
-- Problem frame: 小尺度机器人腿长和驱动受限，刚性躯干使速度与转向能力难同时提高。
-- First principles: 身体侧弯改变支撑多边形和足端相对位移，等效扩大可利用步幅。
-- Mechanism: 仿生鼠 NeRmo 通过柔顺脊柱的侧向屈曲调整姿态和足迹，实现稳定、加速与小半径转弯。
-- Boundary advanced: 实体仿生鼠展示更快步行与敏捷转弯；该研究发表于 2023 年，作为机制对照而非本周新发表成果。
-- Old problem: 腿部控制进步未消除小型四足机动作僵硬和效率受限。
-- Why it works: 脊柱作为附加运动自由度，可在不延长腿部的情况下移动身体质心与着地点关系。
-- True novelty: 用实际仿生鼠分离并证明脊柱侧弯对静态稳定、步幅和转弯的独立作用。
-- Evidence: Science Robotics 正式全文给出 NeRmo 实机步行、稳定与机动转弯实验。
+- Tags: drone
+- Score: 0.7475
+- Core insight: 让单目视觉、惯性测量和机体模型互相约束，再把低延迟状态估计直接接到高速飞行控制。
+- Problem frame: 竞速时图像模糊、视觉延迟和 IMU 饱和会同时出现；单目相机又缺少直接深度。难点是如何在无外部定位基础设施时持续提供可用于控制的状态。
+- First principles: 高速闭环对状态的时间一致性极其敏感。已知赛门几何提供尺度约束，动力学提供短时预测，二者可在视觉或惯性短暂异常时相互补充。
+- Mechanism: 神经网络分割赛门，PnP 结合门的几何尺寸估计位姿，再与 IMU 通过 EKF 融合；处理观测延迟并检测加速度计饱和，必要时使用模型预测。仿真训练的 G&CNet 以 500 Hz 直接输出电机指令，离线用机载数据优化标定参数。
+- Boundary advanced: 展示单目和 IMU 支持真实高速竞赛闭环。系统依赖赛门结构、已知尺寸和赛道任务，未具备通用动态避障；多机赛中的碰撞规避仍是限制。
+- Old problem: 只提高检测准确率不足以解决高速飞行：延迟、标定误差和高加速度下的惯性异常，都会让定位与控制共同失稳。
+- Why it works: 几何、学习和动力学承担互补角色；对采样时刻做一致融合并向前传播状态，比把迟到视觉直接拼到最新 IMU 上更适合快速动作。
+- True novelty: 贡献在完整系统对竞争环境中实际故障的处理与实测验证。期刊 10 月 14 日发表，但首份预印本在 1 月 21 日；本次全文是该作者 v1，不能称为刚首次公开的新工作。
+- Evidence: 本次精读的作者稿报告 2025 年 A2RL 的计时赛与人机淘汰赛获胜，最高速度约 100 km/h；控制网络为三层各 64 单元。延迟补偿仿真对照将轨迹 RMS 误差从 0.289 m 降至 0.103 m。竞赛结果、仿真消融与期刊发表日期应分别理解。
 
-## 10. High-speed control and navigation for quadrupedal robots on complex and discrete terrain
-- Venue: Science Robotics
-- Published: 2025-05-28
+## 10. Minute-scale training for microrobot navigation
+- Venue: Nature Machine Intelligence
+- Published: 2026-09-28
 - Type: direct
-- Tags: locomotion
-- Score: 0.6845
-- Core insight: 高速越障必须让落脚规划和可学习跟踪器共同满足动力学可行性。
-- Problem frame: 离散复杂地形的长期落脚优化非凸，规划快则不可靠，精确仿真又难实时。
-- First principles: 先用启发式与神经网络快速筛除无效落脚点，再以物理仿真校核少量候选。
-- Mechanism: 分层规划产生可行落脚序列，生成式目标分布与跟踪器对抗训练，使执行器适应高难落脚。
-- Boundary advanced: Raibo 实机在踏石上达 4 米/秒，并跨越 1.3 米间隙；结果依赖论文设定的地形与平台。
-- Old problem: 单独规划落脚点难保证高速机器人真的能准确踩上目标。
-- Why it works: 物理校核把不可执行方案提前剔除，难度自适应训练降低计划与执行之间的落差。
-- True novelty: 把分层落脚搜索、仿真验证和竞争式目标分布训练联成一条高速导航管线。
-- Evidence: 全文记载 Raibo 实机跑墙、跨 1.3 米沟、4 米/秒踏石，并自主通过坡道、楼梯和障碍。
+- Tags: micro_robot, mobile_robot
+- Score: 0.605
+- Core insight: 把外部图像转成微机器人周围的虚拟激光扫描，以高吞吐仿真和分工明确的奖励设计，快速学会闭环避障导航。
+- Problem frame: 微机器人导航策略训练耗时长，而且到新形态或新通道后容易失效。目标是缩短策略设计周期，同时维持路径平滑与障碍间距。
+- First principles: 训练速度受仿真采样效率与奖励的信息密度共同限制；实机迁移还要求感知表示保留局部几何，避免过度绑定具体外观。
+- Mechanism: 将动力学、几何提取和可行性检查向量化，在大量人工血管环境中并行训练 PPO；任务、进度塑形与平滑安全正则各司其职。实机由外部成像提供位置和虚拟 LiDAR，策略输出磁驱导航命令。
+- Boundary advanced: 实现分钟级训练和若干形态、场景间的零样本部署。核心策略仍为平面策略，三维任务依赖混合控制；数据集为人工血管，外部成像与磁场设备不可省略。
+- Old problem: 训练时间长与奖励设计含混叠加，使研究者难以区分“学得更快”和“最终轨迹更好”这两个问题。
+- Why it works: 并行采样提升吞吐，塑形项提供学习进度信号，正则项约束动作变化与安全距离；局部几何表示帮助策略应对未见障碍布局。
+- True novelty: 主要贡献是训练基础设施、奖励作用的消融分析以及闭环实机验证。虚拟 LiDAR 是外部视觉计算结果，并非微机器人自带激光雷达。
+- Evidence: 13,278 个模拟血管环境、约 19 万次状态转移/秒，训练低于 10 分钟；花粉微粒与螺旋微机器人完成未见障碍、动态障碍和流动扰动测试。本文 9 月 28 日期刊发表；本次精读的可得全文是 8 月 9 日 arXiv v2，须与正式排版版区分。
