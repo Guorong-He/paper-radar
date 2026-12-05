@@ -1,0 +1,267 @@
+[
+  {
+    "paper_id": "crossref:10.1126/scirobotics.aee1549",
+    "title": "Bridging vision-language reasoning and learned control for legged navigation in the wild",
+    "authors": [
+      "Takahiro Miki",
+      "Robin Schmid",
+      "Manthan Patel",
+      "Turcan Tuna",
+      "Julia Richter",
+      "Julian Nubert",
+      "Joonho Lee",
+      "Matthias Müller",
+      "Marco Hutter"
+    ],
+    "venue": "Science Robotics",
+    "published_at": "2026-11-18",
+    "source": "crossref",
+    "doi": "10.1126/scirobotics.aee1549",
+    "url": "https://doi.org/10.1126/scirobotics.aee1549",
+    "pdf_url": "https://www.science.org/doi/pdf/10.1126/scirobotics.aee1549",
+    "robot_type_tags": [
+      "locomotion"
+    ],
+    "paper_type": "direct",
+    "score": 0.87,
+    "abstract": "Autonomous navigation in diverse real-world environments remains one of the greatest challenges in robotics. It demands both robust low-level motion control to handle diverse terrain and high-level reasoning to interpret environmental cues. We present ROAM (Robust Open-world Autonomous Mobility), a system that enables legged robots to perform kilometer-scale navigation in complex alpine and urban settings. ROAM combines the world knowledge of a vision-language model (VLM), pretrained on internet-scale data, with robust locomotion and local planning policies learned in simulation via reinforcement learning (RL). The VLM provides common-sense reasoning and semantic interpretation of the scene, assessing risks, interpreting signs, and producing semantic labels with associated navigation costs. An open-vocabulary segmentation module converts these labels into a dense, real-time risk map, which conditions two pretrained RL policies responsible for agile locomotion and local navigation: effectively coupling high-level VLM reasoning with low-level physical control. Real-world experiments showed the system’s ability to autonomously navigate a wide range of complex real-world environments. The robot completed kilometer-long hikes with minimal intervention, interpreted signs to avoid danger, and evaluated its environment to identify safe areas on which to step. This work represents a step toward the reliable deployment of systems in unstructured environments. However, it also underscores the challenges that remain in VLM reliability and spatial reasoning, indicating that foundational models are a crucial component but not yet a complete solution for navigation in the wild.",
+    "key_figure_path": "figures/crossref_10_1126_scirobotics_aee1549_caption_p3.png",
+    "key_figure_caption": "Fig. 1. Overview of the ROAM pipeline.The proposed system bridges high-level reasoning from vision-language models (VLMs) with low-level actuator commands"
+  },
+  {
+    "paper_id": "crossref:10.1038/s41467-026-77832-2",
+    "title": "Wireless, optoelectronic, multimodal skin sensor for simultaneous monitoring of mechanical stress and vascular responses",
+    "authors": [
+      "Seokjoo Cho",
+      "Jiwon Moon",
+      "Hyeonseok Han",
+      "Jihyeon Ahn",
+      "Kichul Lee",
+      "Gandha Satria Adi",
+      "Donho Lee",
+      "Yong Suk Oh",
+      "Wei Gao",
+      "Inkyu Park"
+    ],
+    "venue": "Nature Communications",
+    "published_at": "2026-10-13",
+    "source": "crossref",
+    "doi": "10.1038/s41467-026-77832-2",
+    "url": "https://doi.org/10.1038/s41467-026-77832-2",
+    "pdf_url": "https://www.nature.com/articles/s41467-026-77832-2.pdf",
+    "robot_type_tags": [],
+    "paper_type": "direct",
+    "score": 0.5175,
+    "abstract": "",
+    "key_figure_path": "figures/36037019545cf5fc9dce0db1.png",
+    "key_figure_caption": "Fig. 1 | Overview of the wireless, battery free optoelectronic multimodal sensor"
+  },
+  {
+    "paper_id": "crossref:10.1038/s41467-026-75213-3",
+    "title": "Concurrent control of natural and robotic limbs through a tactile-encoded brain-computer interface",
+    "authors": [
+      "Tianyu Jia",
+      "Xingchen Yang",
+      "Ciaran McGeady",
+      "Yifeng Li",
+      "Jinzhi Lin",
+      "Kit San Ho",
+      "Feiyu Pan",
+      "Linhong Ji",
+      "Chong Li",
+      "Dario Farina"
+    ],
+    "venue": "Nature Communications",
+    "published_at": "2026-07-02",
+    "source": "crossref",
+    "doi": "10.1038/s41467-026-75213-3",
+    "url": "https://doi.org/10.1038/s41467-026-75213-3",
+    "pdf_url": "https://www.nature.com/articles/s41467-026-75213-3.pdf",
+    "robot_type_tags": [],
+    "paper_type": "direct",
+    "score": 0.5175,
+    "abstract": "Abstract Brain-computer interfaces (BCIs) promise to extend human movement capabilities by enabling direct neural control of supernumerary effectors, yet integrating augmented commands with multiple degrees of freedom without disrupting natural movement remains a key challenge. Here, we propose a tactile-encoded BCI that leverages sensory afferents through a tactile-evoked P300 paradigm, allowing reliable decoding of supernumerary motor intentions even when superimposed with voluntary actions. The interface was evaluated in a multi-day experiment comprising a single motor recognition task to validate baseline BCI performance and a dual-task paradigm to assess the potential influence between the BCI and natural human movement. The interface achieved real-time and reliable decoding of four supernumerary degrees of freedom, with significant performance improvements after three days of training. After training, performance did not differ significantly between the single-task and dual-task conditions, and natural movement remained unimpaired during concurrent supernumerary control. Lastly, the interface was deployed in a movement augmentation task, demonstrating its ability to command two supernumerary robotic arms for functional assistance during bimanual tasks. These results establish a neural interface paradigm for movement augmentation through stimulation of sensory afferents, expanding motor degrees of freedom without impairing natural movement.",
+    "key_figure_path": "figures/38a9d559f8a2038ab0fcaca6.png",
+    "key_figure_caption": "Fig. 1 | Experimental setup for tactile-encoded brain-computer interface con-"
+  },
+  {
+    "paper_id": "arxiv:2611.10894v1",
+    "title": "Zero-Shot VLA Adaptation with Retrieved Guidance",
+    "authors": [
+      "Subin Kim",
+      "Anh-Quan Pham",
+      "Dinesh Jayaraman"
+    ],
+    "venue": "arXiv",
+    "published_at": "2026-11-07",
+    "source": "arxiv",
+    "doi": null,
+    "url": "http://arxiv.org/abs/2611.10894v1",
+    "pdf_url": "https://arxiv.org/pdf/2611.10894v1",
+    "robot_type_tags": [
+      "humanoid"
+    ],
+    "paper_type": "direct",
+    "score": 0.725,
+    "abstract": "Pre-training large parametric \"Vision-Language-Action\" (VLA) models on large demonstration datasets has recently yielded promising results for general-purpose manipulation. However, these models still struggle under even small domain shifts relative to the training data, such as changes in camera viewpoint, background, object identity, or robot morphology. Motivated by the success of Retrieval-Augmented Generation (RAG) in language models, we pursue retrieval to boost VLA performance. Specifically, we seek to leverage retrieval from domain-mismatched, \"in-the-wild\" demonstration datasets like DROID to guide a VLA's behavior in a new target domain. To achieve this, we introduce RAGu, which overcomes robotics-specific challenges for RAG: (1) It incorporates simple geometric calibration to transform source demonstrations into the target setup and reduce cross-domain differences. (2) It uses a coarse-to-fine retrieval strategy that selects, from a large pool of pre-warped candidates, the trajectory most compatible with the base VLA. (3) It guides the VLA's flow-matching inference procedure rather than seeking to retrain the base model or expand its limited context window. We evaluate RAGu across real-world, simulation, sim-to-real transfer, and cross-embodiment humanoid manipulation. We find it improves real-world VLA success rates from 20% to 80% and outperforms the closest-related baselines in sim. Project website: raguvla.github.io",
+    "key_figure_path": "figures/arxiv_2611_10894v1_caption_p2.png",
+    "key_figure_caption": "Figure 1:Overview of RAGu pipeline. (a)We filter real-world datasets using semantic keywords for broad task categories"
+  },
+  {
+    "paper_id": "arxiv:2604.14344v1",
+    "title": "CART: Context-Aware Terrain Adaptation using Temporal Sequence Selection for Legged Robots",
+    "authors": [
+      "Kartikeya Singh",
+      "Youngjin Kim",
+      "Yash Turkar",
+      "Karthik Dantu"
+    ],
+    "venue": "arXiv",
+    "published_at": "2026-04-15",
+    "source": "arxiv",
+    "doi": null,
+    "url": "http://arxiv.org/abs/2604.14344v1",
+    "pdf_url": "https://arxiv.org/pdf/2604.14344v1",
+    "robot_type_tags": [
+      "locomotion"
+    ],
+    "paper_type": "direct",
+    "score": 0.7178,
+    "abstract": "Animals in nature combine multiple modalities, such as sight and feel, to perceive terrain and develop an understanding of how to walk on uneven terrain in a stable manner. Similarly, legged robots need to develop their ability to stably walk on complex terrains by developing an understanding of the relationship between vision and proprioception. Most current terrain adaptation methods are susceptible to failure on complex, off-road terrain as they rely on prior experience, particularly observations from a vision sensor. This experience-based learning often creates a Visual-Texture Paradox between what has been seen and how it actually feels. In this work, we introduce CART, a high-level controller built on a context-aware terrain adaptation approach that integrates proprioception and exteroception from onboard sensing to achieve a robust understanding of terrain. We evaluate our method on multiple terrains using an ANYmal-C robot on the IsaacSim simulator and a Boston Dynamics SPOT robot for our real-world experiments. To evaluate the learned contextual terrain properties, we adapt vibrational stability on the base of the robot as a metric. We compare CART with various state-of-the-art baselines equipped with multimodal sensing in both simulation and the real world. CART achieves an average success rate improvement of 5% over all baselines in simulation and improves the overall stability up to 45% and 24% in the real world without increasing the time taken by the robot to accomplish locomotion tasks.",
+    "key_figure_path": "figures/fb1e5c0412ca6720d65962a4.png",
+    "key_figure_caption": "Fig. 1: Context switching using CART:Robot traverse through slushy snow overlayed on grass. On the left, we show the actual image"
+  },
+  {
+    "paper_id": "crossref:10.1038/s41467-025-66575-1",
+    "title": "A tactile gripper on an optical fiber for perception and actuation",
+    "authors": [
+      "Chang-Xu Li",
+      "Yu-Qing Liu",
+      "Dong-Dong Han",
+      "Shi-Liang Qu",
+      "Yong-Lai Zhang"
+    ],
+    "venue": "Nature Communications",
+    "published_at": "2025-12-13",
+    "source": "crossref",
+    "doi": "10.1038/s41467-025-66575-1",
+    "url": "https://doi.org/10.1038/s41467-025-66575-1",
+    "pdf_url": "https://www.nature.com/articles/s41467-025-66575-1.pdf",
+    "robot_type_tags": [
+      "manipulation"
+    ],
+    "paper_type": "direct",
+    "score": 0.5192,
+    "abstract": "",
+    "key_figure_path": "figures/68a830c038eace12f88e7014.png",
+    "key_figure_caption": "Fig. 1 | Schematic illustration of the design principle, working mechanism and"
+  },
+  {
+    "paper_id": "crossref:10.1126/sciadv.aee1381",
+    "title": "AI-driven robotics for optics",
+    "authors": [
+      "Shiekh Zia Uddin",
+      "Sachin Vaidya",
+      "Shrish Choudhary",
+      "Zhuo Chen",
+      "Raafat K. Salib",
+      "Luke Huang",
+      "Dirk R. Englund",
+      "Marin Soljačić"
+    ],
+    "venue": "Science Advances",
+    "published_at": "2026-08-21",
+    "source": "crossref",
+    "doi": "10.1126/sciadv.aee1381",
+    "url": "https://doi.org/10.1126/sciadv.aee1381",
+    "pdf_url": "https://www.science.org/doi/pdf/10.1126/sciadv.aee1381",
+    "robot_type_tags": [],
+    "paper_type": "direct",
+    "score": 0.5975,
+    "abstract": "Optical experiments are essential across science and technology, yet their design, assembly, and alignment remain predominantly manual, limiting throughput, reproducibility, and scalability. Automating such experiments is challenging because of stringent precision requirements and the diversity of setups in typical real-world optical laboratory environments. Here, we introduce a platform that integrates generative artificial intelligence, computer vision, and precision robotics to automate free-space optical experiments. The system translates user-defined goals into valid optical configurations, assembles them with submillimeter accuracy, and performs micrometer-scale fine alignment using a robotic tool. It then executes a range of accurate measurements, including beam characterization, polarization mapping, and spectroscopy. This work establishes a platform for reconfigurable optics automation, potentially enabling programmable and adaptive experimental workflows.",
+    "key_figure_path": "figures/fa1ff35a7f41f7292d2e053a.png",
+    "key_figure_caption": "Figure 1. Overview of the AI-driven robotics platform for free-"
+  },
+  {
+    "paper_id": "crossref:10.1038/s41467-026-78271-9",
+    "title": "Reinforcement learning guided robotic platform that investigates and discovers asymmetric reactions",
+    "authors": [
+      "Patryk Klochowicz",
+      "Ahmad F. Kassir",
+      "Chandrakanta Parida",
+      "Jarosław M. Granda"
+    ],
+    "venue": "Nature Communications",
+    "published_at": "2026-10-13",
+    "source": "crossref",
+    "doi": "10.1038/s41467-026-78271-9",
+    "url": "https://doi.org/10.1038/s41467-026-78271-9",
+    "pdf_url": "https://www.nature.com/articles/s41467-026-78271-9.pdf",
+    "robot_type_tags": [
+      "mobile_robot"
+    ],
+    "paper_type": "direct",
+    "score": 0.605,
+    "abstract": "Abstract Autonomous robotic platforms accelerate chemical discovery by coupling automated experimentation with algorithmic decision-making, but most lack integrated support for chirality and the sequential decision-making required to explore asymmetric reaction spaces with unknown reactivity and stereochemical outcomes. Here, we report a bespoke robotic platform guided by deep reinforcement learning that autonomously navigates a defined asymmetric reaction space by scouting reaction conditions, discovering chiral products, screening catalysts and mapping substrate scope. The structure-agnostic workflow is enabled by a digital twin of asymmetric catalysis, in which control policies are trained before transfer to the laboratory. We validate the approach in chiral phosphoric acid catalysis: over 30 days, the system made more than 3,000 decisions and uncovered four highly enantioselective transformations, including an axially chiral molecule and three allene syntheses, one involving the enantioselective functionalization of a pyrrolopyrrole moiety. These results highlight deep reinforcement learning-guided autonomy as a strategy for discovery in complex catalytic systems.",
+    "key_figure_path": "figures/7f4866c2d0f1c0301a2b8db7.png",
+    "key_figure_caption": "Fig. 1 | Autonomous workﬂow and robotic system for asymmetric catalysis."
+  },
+  {
+    "paper_id": "crossref:10.1126/scirobotics.adu8009",
+    "title": "Microscopic robots that sense, think, act, and compute",
+    "authors": [
+      "Maya M. Lassiter",
+      "Jungho Lee",
+      "Kyle Skelil",
+      "Li Xu",
+      "Lucas Hanson",
+      "William H. Reinhardt",
+      "Dennis Sylvester",
+      "Mark Yim",
+      "David Blaauw",
+      "Marc Z. Miskin"
+    ],
+    "venue": "Science Robotics",
+    "published_at": "2025-12-10",
+    "source": "crossref",
+    "doi": "10.1126/scirobotics.adu8009",
+    "url": "https://doi.org/10.1126/scirobotics.adu8009",
+    "pdf_url": "https://www.science.org/doi/pdf/10.1126/scirobotics.adu8009",
+    "robot_type_tags": [],
+    "paper_type": "direct",
+    "score": 0.5563,
+    "abstract": "Although miniaturization has been a goal in robotics for nearly 40 years, roboticists have struggled to access submillimeter dimensions without making sacrifices to onboard information processing because of the unique physics of the microscale. Consequently, microrobots often lack the key features that distinguish their macroscopic cousins from other machines, namely, on-robot systems for decision-making, sensing, feedback, and programmable computation. Here, we take up the challenge of building a robot comparable in size to a single-celled paramecium that can sense, think, and act using onboard systems for computation, sensing, memory, locomotion, and communication. Built massively in parallel with fully lithographic processing, these microrobots can execute digitally defined algorithms and autonomously change behavior in response to their surroundings. Combined, these results pave the way for general-purpose microrobots that can be programmed many times in a simple setup and can work together to carry out tasks without supervision in uncertain environments.",
+    "key_figure_path": "figures/7905f9d9b900f050431c837e.png",
+    "key_figure_caption": "Figure 1: Overview of the microrobot circuits. A: Each robot contains several integrated pieces of microelectronics, spanning sensing, memory, processing, communication, and power.  These devices are fabricated together in a 55 nm CMOS process at a commercial foundry a"
+  },
+  {
+    "paper_id": "crossref:10.1126/scirobotics.adr9578",
+    "title": "Hearing the shape of an arena with spectral swarm robotics",
+    "authors": [
+      "Leo Cazenille",
+      "Nicolas Lobato-Dauzier",
+      "Alessia Loi",
+      "Loona Macabre",
+      "Mika Ito",
+      "Olivier Marchal",
+      "Soo-Hyeon Kim",
+      "Nathanael Aubert-Kato",
+      "Nicolas Bredeche",
+      "Anthony J. Genot"
+    ],
+    "venue": "Science Robotics",
+    "published_at": "2026-10-21",
+    "source": "crossref",
+    "doi": "10.1126/scirobotics.adr9578",
+    "url": "https://doi.org/10.1126/scirobotics.adr9578",
+    "pdf_url": "https://www.science.org/doi/pdf/10.1126/scirobotics.adr9578",
+    "robot_type_tags": [
+      "swarm_robot"
+    ],
+    "paper_type": "direct",
+    "score": 0.605,
+    "abstract": "Swarm robotics relies on robots with minimal sensing and computation that achieve self-organization at the level of the collective to address a variety of tasks. Yet, swarm robotics still struggles with global tasks that require understanding the broader spatial context in which robots operate, such as identifying the shape of the arena in which they are embedded. Here, we introduce spectral swarm robotics, a framework in which robots recover global spectral descriptors of the swarm’s geometric structure through strictly local interactions. To do so, robots emulate diffusion to locally estimate Laplacian spectral invariants, quantities normally obtained only through centralized computation. These spectral values serve as compact descriptors of the environment. In the present proof of concept, robots estimated the second Laplacian eigenvalue, λ 2 , and used it to classify arenas from a predefined set of shapes with distinct spectral signatures. We show that estimating a single eigenvalue is sufficient for one-shot classification among selected confined environments with distinct spectral signatures. We uncovered a scaling law linking swarm size (a global parameter) and interaction radius (a local parameter) that ensures robust estimation. We validated the approach experimentally on two distinct hardware platforms, Kilobots and Pogobots, achieving reliable classification of arena shapes under realistic noise and sparse connectivity conditions. Last, we discuss how locally recovering Laplacian spectral invariants opens avenues for swarm robotics in settings where producing efficient collective behaviors strongly depends on the global structure of the swarm.",
+    "key_figure_path": "figures/3040697a684cba1fb359672e.png",
+    "key_figure_caption": "Figure 1: Framework of spectral swarm robotics. a: Description of our contribution: a swarm of robots"
+  }
+]
