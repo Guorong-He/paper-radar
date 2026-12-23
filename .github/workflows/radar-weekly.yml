@@ -57,13 +57,11 @@ jobs:
         run: |
           if [[ "$REPLAY" == "true" ]]; then
             python radar.py replay
-          elif [[ "$EVENT" == "push" ]] && python -c 'import radar; assert radar.read(radar.ROOT/"manifest.json")["issue_date"]==str(radar.target())'; then
-            python radar.py replay
           else
             python radar.py build
           fi
       - name: Test both pages in Chrome at 1440 and 390 pixels
-        if: steps.issue.outputs.mode == 'publish' || steps.issue.outputs.mode == 'replay'
+        if: steps.issue.outputs.mode == 'publish' || steps.issue.outputs.mode == 'replay' || steps.issue.outputs.mode == 'preview'
         working-directory: .github/radar
         env:
           ISSUE: ${{ steps.issue.outputs.date }}
@@ -107,7 +105,7 @@ jobs:
         if: steps.issue.outputs.mode != 'waiting' && success()
         working-directory: .github/radar
         env:
-          ISSUE: ${{ steps.issue.outputs.date }}
+          ISSUE: ${{ steps.issue.outputs.public_date }}
         run: python radar.py verify "$ISSUE"
       - name: Report an unavailable feed separately
         if: always() && steps.collect.outcome == 'failure'

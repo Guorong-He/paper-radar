@@ -122,6 +122,17 @@ def target():
     sunday=TODAY+timedelta(days=6-TODAY.weekday())
     return sunday
 
+def mode_for(today,live,due,has_draft,on_push=False):
+    # New work never changes the issue due for delivery. Test in scratch
+    # through Thursday, then promote the checked pages on Friday or later.
+    if has_draft and live<due and today>=due-timedelta(days=2):
+        return "publish"
+    if has_draft and on_push:
+        return "preview"
+    if live>=due:
+        return "replay" if on_push else "verify"
+    return "waiting"
+
 def tier(p):
     if p.source=="arxiv":
         return "preprint"
@@ -296,13 +307,12 @@ def load_entry(row):
     require(allowed_publication(p.venue,p.source,PROFILE),"unapproved venue")
     data=download(p.pdf_url)
     p.fulltext,p.key_figure_caption,pages=pdf_text(p,data)
-    if not p.abstract:
-        p.abstract=strip(p.fulltext[:3500])
+    if not p.abstract or not candidate_audit(p,PROFILE)['accepted']:
+        p.abstract=strip(p.abstract+" "+p.fulltext[:3500])
     enrich_papers([p],PROFILE)
     audit=candidate_audit(p,PROFILE)
     require(audit['accepted'] and not re.search(r'(?i)\b(review article|systematic review|meta-analysis|editorial|news & views)\b',p.fulltext[:220]),"not a primary research match")
     figure(p,row,data,pages)
-    p.abstract="" # The private text layer never belongs in the public packet.
     a=analysis(row["analysis"])
     if p.source=="arxiv":
         require(row["fit"]=="core" and '预印本' in a['evidence_summary'],"preprint disclosure")
@@ -319,11 +329,14 @@ def edit(day,path):
     direct=0
     seen=history(day)
     for item in doc["papers"]:
+        print("Validating record",len(papers)+1,"of 6")
         p,a,category=load_entry(item)
         ids=identities({"title":p.title,"doi":p.doi,"paper_id":stable(p),"pdf_url":p.pdf_url})
         require(not seen.intersection(ids) and not blocked(ids),"duplicate")
         seen.update(ids)
         require(day-timedelta(days=1095)<=p.published_at<=min(day,TODAY),"date out of range")
+        if p.source=="arxiv":
+            require(0<=(day-p.published_at).days<7,"preprint outside this issue week")
         if (day-p.published_at).days>90:
             require("旧文回看" in a["evidence_summary"] or "旧文回看" in a["email_summary"],"missing recency disclosure")
         papers.append(p)
@@ -332,6 +345,8 @@ def edit(day,path):
     require(direct>=5,"insufficient direct studies")
     validate_mix(papers)
     scored=score_papers(papers,PROFILE,day)
+    for paper in papers:
+        paper.abstract="" # Never publish text extracted from a PDF for scoring.
     export_research_packet(scored,stable)
     save("output/analyses.json",analyses)
 
@@ -405,9 +420,9 @@ def output(key,value):
 def main():
     live=date.fromisoformat(read(ROOT/'manifest.json')['issue_date'])
     due=target()
-    editor=ROOT/".github/radar/editions"/f"{due}.json"
+    when=max(due,live+timedelta(days=7))
+    editor=ROOT/".github/radar/editions"/f"{when}.json"
     if sys.argv[1]=="collect":
-        when=max(due,live+timedelta(days=7))
         save(ROOT/'.github/radar/pool.json',discover(when))
         return
     if sys.argv[1]=="verify":
@@ -432,23 +447,20 @@ def main():
                 if attempt==9:raise
                 time.sleep(18)
     require(sys.argv[1] in ("build","replay"),"invalid command")
-    if sys.argv[1]=="replay":
+    mode="replay" if sys.argv[1]=="replay" else mode_for(TODAY,live,due,editor.is_file(),os.environ.get("EVENT")=="push")
+    if mode=="replay":
         replay(live)
         render(live)
-        output("mode","replay")
-        output("date",live)
-    elif live>=due:
-        output("mode","verify")
-        output("date",live)
-    elif editor.is_file():
-        require(not (ROOT/"issues"/str(due)).exists(),"immutable archive")
-        edit(due,editor)
-        render(due)
-        output("mode","publish")
-        output("date",due)
-    else:
-        output("mode","waiting")
+    elif mode in ("publish","preview"):
+        require(not (ROOT/"issues"/str(when)).exists(),"immutable archive")
+        require(mode!="publish" or (live<when==due and TODAY.weekday()>=4),"premature publication")
+        edit(when,editor)
+        render(when)
+    elif mode=="waiting":
         require(TODAY<due,"missing Sunday edition")
+    output("mode",mode)
+    output("date",when if mode in ("publish","preview") else live)
+    output("public_date",when if mode=="publish" else live)
 
 if __name__=="__main__":
     main()
