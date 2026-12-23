@@ -1,0 +1,168 @@
+[
+  {
+    "paper_id": "crossref:10.1126/scirobotics.aeg6618",
+    "title": "Controlled flight of an insect-scale flapping-wing robot via integrated onboard sensing and computation",
+    "authors": [
+      "Yi-Hsuan Hsiao",
+      "Quang Phuc Kieu",
+      "Zhongtao Guan",
+      "Suhan Kim",
+      "Jiaze Cai",
+      "Owen Matteson",
+      "Jonathan P. How",
+      "E. Farrell Helbling",
+      "YuFeng Chen"
+    ],
+    "venue": "Science Robotics",
+    "published_at": "2026-11-18",
+    "source": "crossref",
+    "doi": "10.1126/scirobotics.aeg6618",
+    "url": "https://doi.org/10.1126/scirobotics.aeg6618",
+    "pdf_url": "https://www.science.org/doi/pdf/10.1126/scirobotics.aeg6618",
+    "robot_type_tags": [
+      "flapping_wing",
+      "micro_robot",
+      "drone"
+    ],
+    "paper_type": "direct",
+    "score": 0.5425,
+    "abstract": "Aerial insects can effortlessly navigate dense vegetation, whereas similarly sized aerial robots typically depend on offboard sensors and computation to maintain stable flight. This disparity restricts insect-scale robots to operation in motion-capture environments, substantially limiting their applicability to tasks such as search-and-rescue operations and precision agriculture. In this work, we present a 1.29-gram aerial robot capable of hovering and tracking trajectories with solely onboard sensing and computation. The combination of a sensor suite, estimators, and a low-level controller achieved centimeter-scale positional flight accuracy. In addition, we developed a hierarchical controller in which a human operator provides high-level commands to direct the robot’s motion. In a 30-second flight experiment conducted outside a motion-capture system, the robot avoided obstacles and ultimately landed on a sunflower. This level of sensing and computational autonomy represents a notable advancement for the aerial microrobotics community, opening further opportunities to explore onboard planning and power autonomy.",
+    "key_figure_path": "figures/crossref_10_1126_scirobotics_aeg6618_caption_p4.png",
+    "key_figure_caption": "Figure 1:Overview of robot design, flight package selection, and sensory autonomous flight.A) An"
+  },
+  {
+    "paper_id": "crossref:10.1126/scirobotics.aed1423",
+    "title": "ALBATROSS: A bioinspired, aerially deployable, autonomous sailing sensor platform",
+    "authors": [
+      "Shane Kyi Hla Win",
+      "Danial Sufiyan",
+      "Brian Leonard Suhadi",
+      "Luke Soe Thura Win",
+      "Xinyu Cai",
+      "Wei Jun Ang",
+      "Shaohui Foong"
+    ],
+    "venue": "Science Robotics",
+    "published_at": "2026-09-30",
+    "source": "crossref",
+    "doi": "10.1126/scirobotics.aed1423",
+    "url": "https://doi.org/10.1126/scirobotics.aed1423",
+    "pdf_url": "https://www.science.org/doi/pdf/10.1126/scirobotics.aed1423",
+    "robot_type_tags": [
+      "bioinspired"
+    ],
+    "paper_type": "direct",
+    "score": 0.6675,
+    "abstract": "Rapid deployment of autonomous sensor platforms in remote aquatic areas remains a challenge for environmental monitoring, disaster response, and ocean science. We present ALBATROSS (Airborne Lander with Buoyant AuToROtating Sailing Sensor), a hybrid bioinspired robot that passively autorotates for soft water landing and transitions into a wind-driven sailboat. Its dual-function rigid wingsails, acting as both sails and autorotating wings, enable efficient descent and propulsion. A freely rotating main sail, controlled by a tail rudder, and a directly actuated front sail enhance thrust and aerodynamic stability. A biomimetic caudal fin–inspired rudder enables propulsion during low-wind conditions and agile maneuvering in challenging upwind tacking. We empirically evaluated different wingsail airfoils through wind tunnel testing and optimized rudder design through hydrodynamic modeling, material selection, and speed-power efficiency analysis across different sizes and stiffnesses. Field experiments validate aerial deployment from 150 meters, autorotating descent, passive self-righting, and successful waypoint navigation using both rule-based control and a reinforcement learning approach. By integrating minimal actuation, bioinspired structures, and passive dynamics across aerial and marine operating regimes, this work extracts generalizable design principles for lightweight, aerially deployable sailing robots capable of robust, energy-efficient marine sensing.",
+    "key_figure_path": "figures/crossref_10_1126_scirobotics_aed1423_caption_p3.png",
+    "key_figure_caption": "Fig. 1. Nature- inspired aerial deployment, autonomous sailing, and biomimetic secondary propulsion. (A) our hybrid platform, albatRoSS, is intended for deploy-"
+  },
+  {
+    "paper_id": "crossref:10.1038/s41467-026-79488-4",
+    "title": "Learning-augmented robotic automation for real-world manufacturing",
+    "authors": [
+      "Yunho Kim",
+      "Van Quan Nguyen",
+      "Taewhan Kim",
+      "Young Jin Heo",
+      "Joonho Lee"
+    ],
+    "venue": "Nature Communications",
+    "published_at": "2026-12-12",
+    "source": "crossref",
+    "doi": "10.1038/s41467-026-79488-4",
+    "url": "https://doi.org/10.1038/s41467-026-79488-4",
+    "pdf_url": "https://www.nature.com/articles/s41467-026-79488-4.pdf",
+    "robot_type_tags": [],
+    "paper_type": "direct",
+    "score": 0.535,
+    "abstract": "Abstract Industrial robots are widely used in manufacturing, yet most manipulation still depends on fixed waypoint scripts that are brittle to environmental changes. Learning-based control offers a more adaptive alternative, but it remains unclear whether such methods, still mostly confined to laboratory demonstrations, can sustain hours of reliable operation, deliver consistent quality, and behave safely around people on a live production line. Here we present Learning-Augmented Robotic Automation, a hybrid system that integrates learned task controllers and a neural 3D safety monitor into conventional industrial workflows. It retains the core industrial automation backbone while introducing learning only where adaptability is needed. We deployed the system on an electric-motor production line to automate deformable cable insertion and soldering under real manufacturing constraints, a step previously performed manually by human workers. With less than 20 minutes of real-world data per task, the system operated continuously for 5 hours 10 minutes, producing 108 motors without physical fencing and achieving a 99.4% pass rate on product-level quality-control tests. It achieved near-human takt time with reduced cycle-time variability while consistently producing high-quality solder joints comparable to those of experienced operators. These results establish a practical pathway for extending industrial automation with learning-based methods.",
+    "key_figure_path": "figures/crossref_10_1038_s41467-026-79488-4_publisher_fig1.png",
+    "key_figure_caption": "Fig. 1 | Production line deployment. a Overview of the workstation deployed on"
+  },
+  {
+    "paper_id": "crossref:10.1038/s41467-026-80135-1",
+    "title": "Self-powered infrared 2D Nb8PtSe20 sensors for nighttime unmanned aerial vehicle perception",
+    "authors": [
+      "Jiangdong Zhang",
+      "Pingwei Liu",
+      "Yechao Lin",
+      "Weina Zhao",
+      "Peng Yu",
+      "Yueli Zhang",
+      "Guowei Yang"
+    ],
+    "venue": "Nature Communications",
+    "published_at": "2026-12-01",
+    "source": "crossref",
+    "doi": "10.1038/s41467-026-80135-1",
+    "url": "https://doi.org/10.1038/s41467-026-80135-1",
+    "pdf_url": "https://www.nature.com/articles/s41467-026-80135-1.pdf",
+    "robot_type_tags": [
+      "drone"
+    ],
+    "paper_type": "direct",
+    "score": 0.685,
+    "abstract": "Nighttime unmanned aerial vehicle (UAV) vision requires compact detectors that combine broadband infrared detection with in-sensor processing, yet visible-light sensors fail in darkness and existing long-wave infrared (LWIR) detectors typically require cryogenic cooling and off-chip computation. Self-powered two-dimensional (2D) van der Waals photodetectors combining LWIR sensing, in-sensor convolution, and nighttime UAV perception are currently underexplored. Here we report Nb8PtSe20, a metallic 2D van der Waals material in which the Pt–Se bonding expands the Se–Nb rings to yield a large six-membered ring area (~15 Å2). Its metallic electronic structure enables room-temperature, self-powered photothermoelectric detection from 671 nm to 10.6 μm. At 10.6 μm, the device delivers a zero-bias responsivity of 3.0 A W−1 and a responsivity of 100.6 A W−1 at 0.5 V. Its bidirectional photocurrent scales linearly with illumination position and intensity, enabling in-sensor convolution across visible and infrared bands. Combined with a multimodal Vision Transformer, the Nb8PtSe20 sensor array achieves a mean average precision (mAP) of 50.76% for nighttime UAV small-object detection on the RGBTDronePerson dataset, outperforming architectures without in-sensor convolution (45.82%) and single-modality network (23.00%). These results establish Nb8PtSe20 as a platform for broadband optoelectronics and hardware-efficient intelligent vision in low-visibility environments.",
+    "key_figure_path": "figures/crossref_10_1038_s41467-026-80135-1_publisher_fig1.png",
+    "key_figure_caption": "Fig. 1 | Crystal structure and characterization of Nb8PtSe20. a Crystal structure"
+  },
+  {
+    "paper_id": "crossref:10.1038/s41467-026-79950-3",
+    "title": "Metasurface-empowered polarization LiDAR for multi-dimensional perception",
+    "authors": [
+      "Jitao Ji",
+      "Junyi Wang",
+      "Chengting Shen",
+      "Chen Wang",
+      "Zhizhang Wang",
+      "Xueyun Li",
+      "Jiacheng Sun",
+      "Zhenxing Sun",
+      "Kelan Chen",
+      "Xian Long",
+      "Yuxin Ma",
+      "Xiangfei Chen",
+      "Weiji He",
+      "Shining Zhu",
+      "Tao Li"
+    ],
+    "venue": "Nature Communications",
+    "published_at": "2026-12-05",
+    "source": "crossref",
+    "doi": "10.1038/s41467-026-79950-3",
+    "url": "https://doi.org/10.1038/s41467-026-79950-3",
+    "pdf_url": "https://www.nature.com/articles/s41467-026-79950-3.pdf",
+    "robot_type_tags": [],
+    "paper_type": "direct",
+    "score": 0.455,
+    "abstract": "The pursuit of comprehensive situational awareness in advanced sensing applications necessitates a shift towards multi-dimensional perception beyond the conventional ranging and intensity data provided by light detection and ranging (LiDAR). Polarization, as a fundamental property of light highly sensitive to object’s surface morphology and material, showcases a significant sensing dimension. However, it remains elusive in existing LiDAR systems due to the challenges in miniaturization and operational convenience. Here, we propose a polarization LiDAR that empowers frequency-modulated continuous wave (FMCW) ranging with polarization analysis through integrating a metalens-based polarimeter. This synergistic approach enables the single-shot extraction of all Stokes parameters, realizing simultaneous acquisition of distance, velocity, and polarization information. Crucially, we demonstrate the utility of polarization LiDAR in resolving the unambiguous separation of real objects from reflected artifacts. This work establishes a practical framework for enhancing the functionalities of LiDAR, potentially paving the way for next-generation intelligent driving and high-precision metrology.",
+    "key_figure_path": "figures/crossref_10_1038_s41467-026-79950-3_publisher_fig1.png",
+    "key_figure_caption": "Fig. 1 | Operation principle of the proposed polarization FMCW LiDAR."
+  },
+  {
+    "paper_id": "crossref:10.1038/s41467-026-73073-5",
+    "title": "Strain-localized luminescent e-skin for high-resolution pressure mapping and visual force feedback",
+    "authors": [
+      "Zixiong Wu",
+      "Shuwen Chen",
+      "Shicheng Fan",
+      "Zheng Qiao",
+      "Jiaming Qi",
+      "Yusheng Zhang",
+      "Chwee Teck Lim"
+    ],
+    "venue": "Nature Communications",
+    "published_at": "2026-05-26",
+    "source": "crossref",
+    "doi": "10.1038/s41467-026-73073-5",
+    "url": "https://doi.org/10.1038/s41467-026-73073-5",
+    "pdf_url": "https://www.nature.com/articles/s41467-026-73073-5.pdf",
+    "robot_type_tags": [],
+    "paper_type": "direct",
+    "score": 0.6901,
+    "abstract": "Electronic skins (e-skins) that emulate human intuitive tactile perception with visual feedback capabilities are vital for next-generation wearables, robotics, and biomedical applications. However, existing visualized pressure mapping systems either require dense pixelated arrays that add bulk, complexity and signal crosstalk, or rely on rigid or semi‑rigid architecture,  and are not able to conform to dynamically changing curved, soft surfaces. Here, we report a soft mechano-electroluminescent e-skin for high-resolution visualized pressure mapping. Quantitative pressure sensing is achieved on curved and compliant substrates. Built with an ultrathin, entirely soft microstructured architecture, it harnesses strain-localized deformation and intrinsic, in‑situ force–electric–optical coupling within a continuous device stack to achieve high‑fidelity pressure mapping without discrete sensing pixels. It achieves a spatial resolution of 30 μm (847 dpi) and high luminescent sensitivity (1.12 cd·m⁻²·kPa⁻¹). This e-skin allows real-time mapping of pressure distributions and recognition of fine tactile features like fingerprints. Integrated with plantar sensors and also laparoscopic tools, it also enables visual force feedback, enhancing gait analysis and surgical training, respectively. This approach offers a soft, compact, multimodal platform for intelligent tactile interfaces.",
+    "key_figure_path": "figures/crossref_10_1038_s41467-026-73073-5_publisher_fig1.png",
+    "key_figure_caption": "Fig. 1 | Design of the soft mechano-sensory eLuminator for user-interactive"
+  }
+]

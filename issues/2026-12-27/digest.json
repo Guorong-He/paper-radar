@@ -1,0 +1,210 @@
+[
+  {
+    "title": "Controlled flight of an insect-scale flapping-wing robot via integrated onboard sensing and computation",
+    "authors": [
+      "Yi-Hsuan Hsiao",
+      "Quang Phuc Kieu",
+      "Zhongtao Guan",
+      "Suhan Kim",
+      "Jiaze Cai",
+      "Owen Matteson",
+      "Jonathan P. How",
+      "E. Farrell Helbling",
+      "YuFeng Chen"
+    ],
+    "venue": "Science Robotics",
+    "published_at": "2026-11-18",
+    "paper_type": "direct",
+    "robot_type_tags": [
+      "flapping_wing",
+      "micro_robot",
+      "drone"
+    ],
+    "score": 0.5425,
+    "url": "https://doi.org/10.1126/scirobotics.aeg6618",
+    "pdf_url": "https://www.science.org/doi/pdf/10.1126/scirobotics.aeg6618",
+    "analysis": {
+      "core_insight": "给扑翼机器人留出 244 毫克载荷，就能把测量、估计和飞行控制一起带上天。",
+      "problem_frame": "离开动作捕捉室，一台昆虫尺度的飞行器如何知道自己在往哪里漂？",
+      "first_principles": "地面纹理划过视野的速度同时受飞行高度、平移和转动影响。单靠光流，很难分清这三个量。",
+      "mechanism": "惯性测量提供转动信息，向下测距给光流补上尺度。机载微控制器用这些信号估计运动，以 480 Hz 运行控制回路。",
+      "boundary_advanced": "1.29 克的扑翼平台能在没有外部定位的环境中受控飞行。供电和高层指令仍有外部依赖。",
+      "old_problem": "微型平台能带起的电子设备有限，增加测量精度往往要付出升力代价。",
+      "why_it_works": "减轻电子模块和提高驱动器推力同时进行，留出了把测量转成动作修正的机载计算余量。",
+      "true_novelty": "作者把可用推力、传感器组合和闭环频率放进同一架实物验证，给出了小型扑翼机的系统设计实例。",
+      "evidence_summary": "近 90 天补选。已发表于 Science Robotics，实验数字和图 1 取自作者预印本。7 秒的八字轨迹中，高度和位置均方根误差分别为 0.29 和 2.19 厘米。另有约 30 秒的人工高层指令飞行演示。",
+      "email_summary": "1.29 克扑翼机在机上融合光流、测距和惯性数据，完成八字轨迹跟踪。",
+      "importance_reason": "复现实验时，值得把转向飞行和直线侧移分开测试，偏航时的横向漂移更容易暴露估计误差。"
+    }
+  },
+  {
+    "title": "ALBATROSS: A bioinspired, aerially deployable, autonomous sailing sensor platform",
+    "authors": [
+      "Shane Kyi Hla Win",
+      "Danial Sufiyan",
+      "Brian Leonard Suhadi",
+      "Luke Soe Thura Win",
+      "Xinyu Cai",
+      "Wei Jun Ang",
+      "Shaohui Foong"
+    ],
+    "venue": "Science Robotics",
+    "published_at": "2026-09-30",
+    "paper_type": "direct",
+    "robot_type_tags": [
+      "bioinspired"
+    ],
+    "score": 0.6675,
+    "url": "https://doi.org/10.1126/scirobotics.aed1423",
+    "pdf_url": "https://www.science.org/doi/pdf/10.1126/scirobotics.aed1423",
+    "analysis": {
+      "core_insight": "同一片翼在空中自转减速，落水扶正后又成了船帆。",
+      "problem_frame": "把传感器空投到远处水面后，平台怎样在没有回收船协助的情况下继续航行？",
+      "first_principles": "下落需要耗散能量，航行需要从风中获取能量。翼面相对气流的朝向一变，两个阶段就能复用同一块结构。",
+      "mechanism": "平台靠配重在入水后自行扶正。气压高度趋稳、罗盘停止连续旋转后，控制器切换到航行模式，用定位和航向信息修正航线。",
+      "boundary_advanced": "空投、扶正和水面导航分别得到实物验证。长期远海返航仍有待测试。",
+      "old_problem": "单独携带降落伞和推进器会增加负载，还要处理落水后缠绕、展开和姿态恢复。",
+      "why_it_works": "自转翼和船帆分时工作，弱风下摆动的舵还能提供额外推力。",
+      "true_novelty": "机械结构完成扶正，传感器负责判断何时开始航行，减少了对主动变形机构的依赖。",
+      "evidence_summary": "近 90 天补选，9 月 30 日发表。小型样机从 150 米高度空投，规则控制与强化学习航行试验使用尺寸大约高出 50% 的另一型号。两组结果不能合并成一次远海任务。",
+      "email_summary": "ALBATROSS 落水后靠配重扶正，用气压和罗盘判断何时开始自主航行。",
+      "importance_reason": "设计跨介质机器人时，可以先测清模式切换的可靠性，再比较不同导航策略的航迹。"
+    }
+  },
+  {
+    "title": "Learning-augmented robotic automation for real-world manufacturing",
+    "authors": [
+      "Yunho Kim",
+      "Van Quan Nguyen",
+      "Taewhan Kim",
+      "Young Jin Heo",
+      "Joonho Lee"
+    ],
+    "venue": "Nature Communications",
+    "published_at": "2026-12-12",
+    "paper_type": "direct",
+    "robot_type_tags": [],
+    "score": 0.535,
+    "url": "https://doi.org/10.1038/s41467-026-79488-4",
+    "pdf_url": "https://www.nature.com/articles/s41467-026-79488-4.pdf",
+    "analysis": {
+      "core_insight": "让固定轨迹负责搬运，让学习控制接手每次都略有不同的细线插接。",
+      "problem_frame": "电机装配线上，线头的初始位置和弯曲程度都在变化，能否保留既有生产程序？",
+      "first_principles": "机械臂重复到达同一坐标，并不意味着柔软的线头也落在同一位置。控制器需要看到末端相对插孔的实际偏差。",
+      "mechanism": "LARA 保留工位间的预设路径，在插线和焊接等环节加入腕部视觉伺服，另用三维感知监测人员进入工作区。",
+      "boundary_advanced": "团队在实际产线上连续运行超过五小时，还记录了两次线缆脱位，让人能追溯失败发生在哪一步。",
+      "old_problem": "固定程序容易受到线材形变影响，整条生产线都用示范学习又会把数据成本摊到许多稳定步骤上。",
+      "why_it_works": "只在偏差会改变操作结果的局部环节采集示范，每项任务的数据采集用时不到 20 分钟。",
+      "true_novelty": "把视觉修正嵌入可复用的工业流程，并按每次具体操作统计长时间运行下的失败。",
+      "evidence_summary": "连续 5 小时 10 分钟处理 108 台电机，324 次操作中成功 322 次。99.4% 是单次操作成功率，不能直接当成整机合格率。",
+      "email_summary": "腕部视觉只在易变步骤接管动作。连续处理 108 台电机时，324 次操作中有 322 次成功。",
+      "importance_reason": "评估生产机器人时，应把操作失败、整机返工和停机时间分开统计。"
+    }
+  },
+  {
+    "title": "Self-powered infrared 2D Nb8PtSe20 sensors for nighttime unmanned aerial vehicle perception",
+    "authors": [
+      "Jiangdong Zhang",
+      "Pingwei Liu",
+      "Yechao Lin",
+      "Weina Zhao",
+      "Peng Yu",
+      "Yueli Zhang",
+      "Guowei Yang"
+    ],
+    "venue": "Nature Communications",
+    "published_at": "2026-12-01",
+    "paper_type": "direct",
+    "robot_type_tags": [
+      "drone"
+    ],
+    "score": 0.685,
+    "url": "https://doi.org/10.1038/s41467-026-80135-1",
+    "pdf_url": "https://www.nature.com/articles/s41467-026-80135-1.pdf",
+    "analysis": {
+      "core_insight": "红外探测器的光电流可以有正负方向，恰好能表示边缘卷积需要的两种权重。",
+      "problem_frame": "夜间无人机图像里，人往往只占几个像素。热信号能帮忙定位，但细小轮廓仍可能被背景吞没。",
+      "first_principles": "相邻区域的亮度差比绝对亮度更能提示边界。若探测环节就能让信号相减，后级模型就能直接利用这种差异。",
+      "mechanism": "室温下，Nb₈PtSe₂₀ 器件的零偏压光电流随照射位置与强度变化。作者把正负响应映射为卷积权重，再融合可见光和热红外特征。",
+      "boundary_advanced": "器件测得的响应覆盖 671 纳米至 10.6 微米。目标检测收益来自数据集评测，整机飞行功耗仍未知。",
+      "old_problem": "夜间单靠可见光难以分开目标与背景，直接加入热图像也可能遗漏微弱的空间变化。",
+      "why_it_works": "正负响应构成差分运算，增强热目标边缘，再由模型利用可见光纹理补充判断。",
+      "true_novelty": "器件物理特性对应到一个可以单独去掉的处理步骤，因此能比较卷积本身带来的收益。",
+      "evidence_summary": "在 RGBTDronePerson 夜间小目标评测中，加入卷积后 mAP 从 45.82 提升到 50.76，增加 4.94 个百分点。零偏压只描述探测器工作条件。",
+      "email_summary": "把双向光电流用于边缘提取后，夜间无人机小目标检测的 mAP 提高 4.94 个百分点。",
+      "importance_reason": "要判断能否装机，下一步应在同一飞行平台上测读出电路功耗、处理延迟和误检率。"
+    }
+  },
+  {
+    "title": "Metasurface-empowered polarization LiDAR for multi-dimensional perception",
+    "authors": [
+      "Jitao Ji",
+      "Junyi Wang",
+      "Chengting Shen",
+      "Chen Wang",
+      "Zhizhang Wang",
+      "Xueyun Li",
+      "Jiacheng Sun",
+      "Zhenxing Sun",
+      "Kelan Chen",
+      "Xian Long",
+      "Yuxin Ma",
+      "Xiangfei Chen",
+      "Weiji He",
+      "Shining Zhu",
+      "Tao Li"
+    ],
+    "venue": "Nature Communications",
+    "published_at": "2026-12-05",
+    "paper_type": "direct",
+    "robot_type_tags": [],
+    "score": 0.455,
+    "url": "https://doi.org/10.1038/s41467-026-79950-3",
+    "pdf_url": "https://www.nature.com/articles/s41467-026-79950-3.pdf",
+    "analysis": {
+      "core_insight": "当镜像和实物给出相似的距离读数时，回波的偏振状态能提供另一条线索。",
+      "problem_frame": "隔着透明板观察场景，怎样判断点云中的障碍来自真实物体还是反射？",
+      "first_principles": "测距约束的是光路长度。同一光程可能经过不同界面，而界面反射会改变光的偏振状态。",
+      "mechanism": "超表面透镜把不同偏振分量分开，单次采集恢复完整斯托克斯参数。调频连续波测量同时给出距离和径向速度。",
+      "boundary_advanced": "亚克力板实验展示了同深度目标和镜像的区分能力。道路上复杂的多次反射仍需单独验证。",
+      "old_problem": "继续提高测距精度也难以分离光程相同的两路回波。",
+      "why_it_works": "偏振与光程携带不同信息，同一时刻采样减少了运动目标在多次测量之间发生错位的机会。",
+      "true_novelty": "把全偏振测量和相干测距测速放到同一次观测中，让深度相同的回波也有可比较的物理差异。",
+      "evidence_summary": "作者报告测距精度 3.7 毫米、测速精度 3 毫米每秒，并展示了镜像区分实验。这两个精度值无法直接推算避障成功率。",
+      "email_summary": "单次采集得到偏振、距离和速度，帮助区分透明板前后的真实目标与镜像。",
+      "importance_reason": "移动机器人遇到玻璃幕墙时，可以用同光程的真假目标作为压力测试，单独统计误报。"
+    }
+  },
+  {
+    "title": "Strain-localized luminescent e-skin for high-resolution pressure mapping and visual force feedback",
+    "authors": [
+      "Zixiong Wu",
+      "Shuwen Chen",
+      "Shicheng Fan",
+      "Zheng Qiao",
+      "Jiaming Qi",
+      "Yusheng Zhang",
+      "Chwee Teck Lim"
+    ],
+    "venue": "Nature Communications",
+    "published_at": "2026-05-26",
+    "paper_type": "direct",
+    "robot_type_tags": [],
+    "score": 0.6901,
+    "url": "https://doi.org/10.1038/s41467-026-73073-5",
+    "pdf_url": "https://www.nature.com/articles/s41467-026-73073-5.pdf",
+    "analysis": {
+      "core_insight": "让压力只点亮接触处附近的薄膜，细小的受力边界就能直接显示出来。",
+      "problem_frame": "手术训练中，操作者看得见工具，却难以判断夹持力集中在哪条边缘。",
+      "first_principles": "软材料受压后会向周围传递应变。即使读出足够细，扩散后的信号也很难还原原来的接触轮廓。",
+      "mechanism": "eLuminator 用薄层结构限制应变扩散，把局部压力变成亮度变化，让操作者根据亮区的位置和强弱调整动作。",
+      "boundary_advanced": "连续发光层能显示细小压力分布，实验包括模拟腹腔镜训练。反馈由人读取，尚未验证机器人自主调力。",
+      "old_problem": "密集电极阵列会增加布线负担，厚的软感知层又会把锋利的接触边缘显示成模糊光斑。",
+      "why_it_works": "应变局限在接触附近，亮区的边界也就更接近真实受力范围。",
+      "true_novelty": "器件把受力、空间定位和可视反馈合在同一层结构中，无需给每一个显示位置独立布线。",
+      "evidence_summary": "旧文回看，5 月 26 日发表。压力成像分辨率达 30 微米，约 847 dpi。实验使用 150 伏、1 千赫交流驱动，移植到小型夹爪前需核算驱动和绝缘成本。",
+      "email_summary": "旧文回看。应变局域化让电子皮肤显示 30 微米尺度的受力细节，可用于观察夹持时的压力分布。",
+      "importance_reason": "迁移到机器人时，可先验证相机读取亮区后，夹爪能否在薄壁物体变形前减小夹持力。"
+    }
+  }
+]
