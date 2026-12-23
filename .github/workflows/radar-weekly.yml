@@ -96,11 +96,26 @@ jobs:
             gh auth setup-git
             git push origin HEAD:main
           fi
-      - name: Request a Pages build for the checked-in branch
-        if: steps.issue.outputs.mode == 'publish' || (steps.issue.outputs.mode == 'replay' && github.event_name == 'push')
+      - name: Recover Pages only if the current edition has no active build
+        if: steps.issue.outputs.mode == 'publish' || steps.issue.outputs.mode == 'verify'
         env:
+          ISSUE: ${{ steps.issue.outputs.public_date }}
           GH_TOKEN: ${{ github.token }}
-        run: gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds" --jq .status
+        run: |
+          set -eu
+          latest=https://guorong-he.github.io/paper-radar/manifest.json
+          if [[ "$(curl --max-time 15 -fsSL "$latest" | jq -r .issue_date || true)" == "$ISSUE" ]]; then
+            echo 'The correct issue is already online.'
+            exit 0
+          fi
+          sleep 12
+          current="$(gh api "repos/$GITHUB_REPOSITORY/pages/builds/latest" --jq '.status' 2>/dev/null || true)"
+          case "$current" in
+            queued|building|pending) echo "Pages already $current"; exit 0 ;;
+          esac
+          if [[ "$(curl --max-time 15 -fsSL "$latest" | jq -r .issue_date || true)" != "$ISSUE" ]]; then
+            gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds" --jq .status
+          fi
       - name: Confirm the public edition, navigation and all six images
         if: steps.issue.outputs.mode != 'waiting' && success()
         working-directory: .github/radar
