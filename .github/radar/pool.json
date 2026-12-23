@@ -1,0 +1,655 @@
+{
+  "issue_date": "2027-01-03",
+  "as_of": "2026-12-23",
+  "metadata_only": true,
+  "candidates": [
+    {
+      "doi": "10.1038/s41592-026-03312-6",
+      "title": "Embodied intelligence enables agentic automation in microscopy",
+      "date": "2026-12-09",
+      "venue": "Nature Methods",
+      "tier": "tier1",
+      "route": "platform_task",
+      "url": "https://www.nature.com/articles/s41592-026-03312-6"
+    },
+    {
+      "doi": "10.1126/scirobotics.aec8218",
+      "title": "Fast Feature Field (F 3 ): A general predictive representation of events for robot perception",
+      "date": "2026-10-14",
+      "venue": "Science Robotics",
+      "tier": "tier1",
+      "route": "platform_task",
+      "url": "https://doi.org/10.1126/scirobotics.aec8218"
+    },
+    {
+      "doi": "10.1038/s42256-026-01320-x",
+      "title": "Exploring nonlinear body oscillations for natural quadruped gaits",
+      "date": "2026-11-27",
+      "venue": "Nature Machine Intelligence",
+      "tier": "tier1",
+      "route": "platform_task",
+      "url": "https://www.nature.com/articles/s42256-026-01320-x"
+    },
+    {
+      "doi": "10.1126/scirobotics.aei1264",
+      "title": "Printing powerful soft robots on a desktop",
+      "date": "2026-11-18",
+      "venue": "Science Robotics",
+      "tier": "tier1",
+      "route": "platform_task",
+      "url": "https://doi.org/10.1126/scirobotics.aei1264"
+    },
+    {
+      "doi": "10.1126/scirobotics.adt2230",
+      "title": "Bioinspired soft enteroscopic robot for intestinal locomotion, steering, and intervention",
+      "date": "2026-10-28",
+      "venue": "Science Robotics",
+      "tier": "tier1",
+      "route": "platform_task",
+      "url": "https://doi.org/10.1126/scirobotics.adt2230"
+    },
+    {
+      "doi": "10.1126/scirobotics.aeh2947",
+      "title": "The Mars 2020 OnBoard Planner: Increasing autonomy mission productivity of the Perseverance rover",
+      "date": "2026-10-28",
+      "venue": "Science Robotics",
+      "tier": "tier1",
+      "route": "platform_task",
+      "url": "https://doi.org/10.1126/scirobotics.aeh2947"
+    },
+    {
+      "doi": "10.1038/s41586-026-10461-3",
+      "title": "Efficient robot navigation inspired by honeybee learning flights",
+      "date": "2026-05-13",
+      "venue": "Nature",
+      "tier": "tier1",
+      "route": "platform_task",
+      "url": "https://www.nature.com/articles/s41586-026-10461-3"
+    },
+    {
+      "doi": "10.1038/s41592-024-02497-y",
+      "title": "NeuroMechFly v2: simulating embodied sensorimotor control in adult Drosophila",
+      "date": "2024-11-12",
+      "venue": "Nature Methods",
+      "tier": "tier1",
+      "route": "platform_task",
+      "url": "https://www.nature.com/articles/s41592-024-02497-y"
+    },
+    {
+      "doi": "10.1038/s41586-026-11102-5",
+      "title": "A quadruped robot designed to complete a marathon on a single battery charge",
+      "date": "2026-09-23",
+      "venue": "Nature",
+      "tier": "tier1",
+      "route": "platform_task",
+      "url": "https://www.nature.com/articles/s41586-026-11102-5"
+    },
+    {
+      "doi": "10.1126/scirobotics.ady2869",
+      "title": "Visual-tactile pretraining and online multitask learning for humanlike manipulation dexterity",
+      "date": "2026-01-28",
+      "venue": "Science Robotics",
+      "tier": "tier1",
+      "route": "platform_task",
+      "url": "https://doi.org/10.1126/scirobotics.ady2869"
+    },
+    {
+      "doi": "10.1126/scirobotics.ads6790",
+      "title": "Learning contact-rich whole-body manipulation with example-guided reinforcement learning",
+      "date": "2025-08-20",
+      "venue": "Science Robotics",
+      "tier": "tier1",
+      "route": "platform_task",
+      "url": "https://doi.org/10.1126/scirobotics.ads6790"
+    },
+    {
+      "doi": "10.1126/scirobotics.ady6304",
+      "title": "Scalable robot collective resilience by sharing resources",
+      "date": "2026-02-11",
+      "venue": "Science Robotics",
+      "tier": "tier1",
+      "route": "platform_task",
+      "url": "https://doi.org/10.1126/scirobotics.ady6304"
+    },
+    {
+      "doi": "10.1038/s41586-025-10041-x",
+      "title": "Multimodal learning with next-token prediction for large multimodal models",
+      "date": "2026-01-28",
+      "venue": "Nature",
+      "tier": "tier1",
+      "route": "platform_task",
+      "url": "https://www.nature.com/articles/s41586-025-10041-x"
+    },
+    {
+      "doi": "10.1038/s41586-025-10033-x",
+      "title": "Optofluidic three-dimensional microfabrication and nanofabrication",
+      "date": "2026-01-28",
+      "venue": "Nature",
+      "tier": "tier1",
+      "route": "platform_task",
+      "url": "https://www.nature.com/articles/s41586-025-10033-x"
+    },
+    {
+      "doi": "10.1038/s41586-025-09304-4",
+      "title": "Mechanical underwater adhesive devices for soft substrates",
+      "date": "2025-07-23",
+      "venue": "Nature",
+      "tier": "tier1",
+      "route": "sensor_task",
+      "url": "https://www.nature.com/articles/s41586-025-09304-4"
+    },
+    {
+      "doi": "10.1038/s41586-024-07557-z",
+      "title": "Mental navigation in the primate entorhinal cortex",
+      "date": "2024-06-12",
+      "venue": "Nature",
+      "tier": "tier1",
+      "route": "biological_navigation",
+      "url": "https://www.nature.com/articles/s41586-024-07557-z"
+    },
+    {
+      "doi": "10.1038/s41928-023-01116-6",
+      "title": "A physicochemical-sensing electronic skin for stress response monitoring",
+      "date": "2024-01-19",
+      "venue": "Nature Electronics",
+      "tier": "tier1",
+      "route": "platform_task",
+      "url": "https://www.nature.com/articles/s41928-023-01116-6"
+    },
+    {
+      "doi": "10.1126/scirobotics.aea2092",
+      "title": "A retrieval-augmented framework enabling VLM spatial awareness for object-centric robot manipulation",
+      "date": "2026-04-29",
+      "venue": "Science Robotics",
+      "tier": "tier1",
+      "route": "platform_task",
+      "url": "https://doi.org/10.1126/scirobotics.aea2092"
+    },
+    {
+      "doi": "10.1126/scirobotics.ads1204",
+      "title": "RoboBallet: Planning for multirobot reaching with graph neural networks and reinforcement learning",
+      "date": "2025-09-03",
+      "venue": "Science Robotics",
+      "tier": "tier1",
+      "route": "platform_task",
+      "url": "https://doi.org/10.1126/scirobotics.ads1204"
+    },
+    {
+      "doi": "10.1126/scirobotics.adp7821",
+      "title": "Miniature deep-sea morphable robot with multimodal locomotion",
+      "date": "2025-03-19",
+      "venue": "Science Robotics",
+      "tier": "tier1",
+      "route": "platform_task",
+      "url": "https://doi.org/10.1126/scirobotics.adp7821"
+    },
+    {
+      "doi": "10.1126/scirobotics.aej7866",
+      "title": "Learning flight navigation like a honey bee",
+      "date": "2026-06-24",
+      "venue": "Science Robotics",
+      "tier": "tier1",
+      "route": "platform_task",
+      "url": "https://doi.org/10.1126/scirobotics.aej7866"
+    },
+    {
+      "doi": "10.1126/scirobotics.adx7524",
+      "title": "Fly motion vision maximizes signal energy transfer between mechanical input and sensor output",
+      "date": "2026-03-11",
+      "venue": "Science Robotics",
+      "tier": "tier1",
+      "route": "platform_task",
+      "url": "https://doi.org/10.1126/scirobotics.adx7524"
+    },
+    {
+      "doi": "10.1126/scirobotics.adw7868",
+      "title": "Energy efficiency and neural control of continuous versus intermittent swimming in a fishlike robot",
+      "date": "2026-01-28",
+      "venue": "Science Robotics",
+      "tier": "tier1",
+      "route": "platform_task",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13166971/"
+    },
+    {
+      "doi": "10.1126/scirobotics.aed8734",
+      "title": "Adaptive humanlike grasping",
+      "date": "2025-11-26",
+      "venue": "Science Robotics",
+      "tier": "tier1",
+      "route": "platform_task",
+      "url": "https://doi.org/10.1126/scirobotics.aed8734"
+    },
+    {
+      "doi": "10.1126/scirobotics.adu2381",
+      "title": "Explosion-powered eversible tactile displays",
+      "date": "2025-08-27",
+      "venue": "Science Robotics",
+      "tier": "tier1",
+      "route": "platform_task",
+      "url": "https://doi.org/10.1126/scirobotics.adu2381"
+    },
+    {
+      "doi": "10.1038/s41586-025-09379-z",
+      "title": "In situ light-field imaging of octopus locomotion reveals simplified control",
+      "date": "2025-08-06",
+      "venue": "Nature",
+      "tier": "tier1",
+      "route": "platform_task",
+      "url": "https://www.nature.com/articles/s41586-025-09379-z"
+    },
+    {
+      "doi": "10.1038/s41551-025-01455-z",
+      "title": "Accelerating primer design for amplicon sequencing using large language model-powered agents",
+      "date": "2025-07-30",
+      "venue": "Nature Biomedical Engineering",
+      "tier": "tier1",
+      "route": "platform_task",
+      "url": "https://www.nature.com/articles/s41551-025-01455-z"
+    },
+    {
+      "doi": "10.1038/s41586-025-09640-5",
+      "title": "A multimodal robotic platform for multi-element electrocatalyst discovery",
+      "date": "2025-09-23",
+      "venue": "Nature",
+      "tier": "tier1",
+      "route": "platform_task",
+      "url": "https://www.nature.com/articles/s41586-025-09640-5"
+    },
+    {
+      "doi": "10.1126/scirobotics.aec7205",
+      "title": "Convergent binocular stereo: Depth perception for humanoid robot vision",
+      "date": "2026-08-26",
+      "venue": "Science Robotics",
+      "tier": "tier1",
+      "route": "platform_task",
+      "url": "https://doi.org/10.1126/scirobotics.aec7205"
+    },
+    {
+      "doi": "10.1038/s41586-026-10950-5",
+      "title": "Explainable deep learning improves human mental models of self-driving cars",
+      "date": "2026-09-02",
+      "venue": "Nature",
+      "tier": "tier1",
+      "route": "platform_task",
+      "url": "https://www.nature.com/articles/s41586-026-10950-5"
+    },
+    {
+      "doi": "10.1126/scirobotics.aea1995",
+      "title": "Demonstrate once, execute on many: Kinematic intelligence for cross-robot skill transfer",
+      "date": "2026-04-15",
+      "venue": "Science Robotics",
+      "tier": "tier1",
+      "route": "platform_task",
+      "url": "https://doi.org/10.1126/scirobotics.aea1995"
+    },
+    {
+      "doi": "10.1126/scirobotics.adu4851",
+      "title": "Miniature magneto-ultrasonic machines for wireless robotic sensing and manipulation",
+      "date": "2025-09-17",
+      "venue": "Science Robotics",
+      "tier": "tier1",
+      "route": "platform_task",
+      "url": "https://doi.org/10.1126/scirobotics.adu4851"
+    },
+    {
+      "doi": "10.1126/scirobotics.adx8924",
+      "title": "BeyondMimic: From motion tracking to versatile humanoid control via guided diffusion",
+      "date": "2026-08-26",
+      "venue": "Science Robotics",
+      "tier": "tier1",
+      "route": "platform_task",
+      "url": "https://doi.org/10.1126/scirobotics.adx8924"
+    },
+    {
+      "doi": "10.1038/s41551-026-01771-y",
+      "title": "A miniature endovascular soft robot for active blood flow regulation in occluded vessels",
+      "date": "2026-08-17",
+      "venue": "Nature Biomedical Engineering",
+      "tier": "tier1",
+      "route": "platform_task",
+      "url": "https://www.nature.com/articles/s41551-026-01771-y"
+    },
+    {
+      "doi": "10.1126/scirobotics.adu0590",
+      "title": "A minimally invasive robotic spinal surgical system for anterior lumbar nerve decompression",
+      "date": "2026-05-27",
+      "venue": "Science Robotics",
+      "tier": "tier1",
+      "route": "platform_task",
+      "url": "https://doi.org/10.1126/scirobotics.adu0590"
+    },
+    {
+      "doi": "10.1126/scirobotics.aed1470",
+      "title": "Advancing minimally invasive precision surgery in large open cavities with robotic flexible endoscopy",
+      "date": "2026-09-16",
+      "venue": "Science Robotics",
+      "tier": "tier1",
+      "route": "platform_task",
+      "url": "https://doi.org/10.1126/scirobotics.aed1470"
+    },
+    {
+      "doi": "10.1126/sciadv.aej0055",
+      "title": "Mechanics-tailored optical fiber knots enable cross-talk-suppressed intelligent tactile interfaces",
+      "date": "2026-12-09",
+      "venue": "Science Advances",
+      "tier": "tier2",
+      "route": "platform_task",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13850569/"
+    },
+    {
+      "doi": "10.1126/sciadv.aej1304",
+      "title": "A skin-integrated thermo-mechanical multimodal array transducer for haptic stimulations",
+      "date": "2026-12-16",
+      "venue": "Science Advances",
+      "tier": "tier2",
+      "route": "platform_task",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13876591/"
+    },
+    {
+      "doi": "10.1126/sciadv.aej2284",
+      "title": "Torque-optimized body morphing enables rapid surface to underwater diving in whirligig beetles",
+      "date": "2026-12-04",
+      "venue": "Science Advances",
+      "tier": "tier2",
+      "route": "platform_task",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13837864/"
+    },
+    {
+      "doi": "10.1126/sciadv.aej2944",
+      "title": "Spatially patterned monolithic hydrogel for highly efficient and resilient soft robotic fish",
+      "date": "2026-12-16",
+      "venue": "Science Advances",
+      "tier": "tier2",
+      "route": "platform_task",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13876586/"
+    },
+    {
+      "doi": "10.1126/sciadv.aed1031",
+      "title": "A stable coin-sized helicopter design with sufficient lift for autonomy",
+      "date": "2026-12-11",
+      "venue": "Science Advances",
+      "tier": "tier2",
+      "route": "platform_task",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13860377/"
+    },
+    {
+      "doi": "10.1126/sciadv.aeg4557",
+      "title": "Morphological intelligence for dynamic aerial interactions",
+      "date": "2026-10-23",
+      "venue": "Science Advances",
+      "tier": "tier2",
+      "route": "platform_task",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13693677/"
+    },
+    {
+      "doi": "10.1038/s41467-026-79010-w",
+      "title": "Bistable origami robot for adaptive multimodal motion actuated by nonuniform magnetic fields",
+      "date": "2026-11-06",
+      "venue": "Nature Communications",
+      "tier": "tier2",
+      "route": "platform_task",
+      "url": "https://www.nature.com/articles/s41467-026-79010-w"
+    },
+    {
+      "doi": "10.1126/sciadv.aeh1001",
+      "title": "Adaptive dual-programming magnetic soft robot with lifelike behavior",
+      "date": "2026-11-06",
+      "venue": "Science Advances",
+      "tier": "tier2",
+      "route": "platform_task",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13742183/"
+    },
+    {
+      "doi": "10.1126/sciadv.aei2845",
+      "title": "Multimodal robotic matter enabled by unified magnetic control primitives",
+      "date": "2026-11-25",
+      "venue": "Science Advances",
+      "tier": "tier2",
+      "route": "platform_task",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13801707/"
+    },
+    {
+      "doi": "10.1038/s41467-026-78557-y",
+      "title": "Intrinsically flexible inorganic piezoelectric subnanowire enables wireless wearable bioelectronics for non-invasive multimodal human-machine interfacing",
+      "date": "2026-10-10",
+      "venue": "Nature Communications",
+      "tier": "tier2",
+      "route": "platform_task",
+      "url": "https://www.nature.com/articles/s41467-026-78557-y"
+    },
+    {
+      "doi": "10.1126/sciadv.aef7691",
+      "title": "Multimodal motion and behavior switching of multistable ciliary walkers",
+      "date": "2026-11-25",
+      "venue": "Science Advances",
+      "tier": "tier2",
+      "route": "platform_task",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13801690/"
+    },
+    {
+      "doi": "10.1126/sciadv.aeh3758",
+      "title": "Battery-free ingestible electronic capsule with programmable high-output soft actuation for active gastrointestinal interventions",
+      "date": "2026-11-13",
+      "venue": "Science Advances",
+      "tier": "tier2",
+      "route": "platform_task",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13763928/"
+    },
+    {
+      "doi": "10.1126/sciadv.aeh5116",
+      "title": "Bioinspired ventral-groove fibers for volume-programmable pneumatic actuation",
+      "date": "2026-10-23",
+      "venue": "Science Advances",
+      "tier": "tier2",
+      "route": "platform_task",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13693658/"
+    },
+    {
+      "doi": "10.1126/sciadv.aej3404",
+      "title": "Quantitative decoupling of texture and material properties with a fingertip-inspired multidimensional haptic sensor",
+      "date": "2026-11-27",
+      "venue": "Science Advances",
+      "tier": "tier2",
+      "route": "platform_task",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13814133/"
+    },
+    {
+      "doi": "10.1126/sciadv.aeh8641",
+      "title": "A skin-like, all-in-one hydrogel engineered via a supramolecular entangled network reinforced with hydrogen-bond-associated nanodomains",
+      "date": "2026-10-30",
+      "venue": "Science Advances",
+      "tier": "tier2",
+      "route": "platform_task",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13721970/"
+    },
+    {
+      "doi": "10.1126/sciadv.aei5869",
+      "title": "Soft-pneumatic single-wavelength modulation of water waves for fluidic logic",
+      "date": "2026-12-02",
+      "venue": "Science Advances",
+      "tier": "tier2",
+      "route": "platform_task",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13826960/"
+    },
+    {
+      "doi": "10.1038/s41467-026-80002-z",
+      "title": "Author Correction: Ultraflexible photoelectrical impedance tomography-based imager for 3-axis robotic tactile sensing",
+      "date": "2026-12-03",
+      "venue": "Nature Communications",
+      "tier": "tier2",
+      "route": "platform_task",
+      "url": "https://www.nature.com/articles/s41467-026-80002-z"
+    },
+    {
+      "doi": "10.1038/s41467-026-79348-1",
+      "title": "4D printing of multi-state pH-responsive microstructures",
+      "date": "2026-11-18",
+      "venue": "Nature Communications",
+      "tier": "tier2",
+      "route": "platform_task",
+      "url": "https://www.nature.com/articles/s41467-026-79348-1"
+    },
+    {
+      "doi": "10.1038/s41467-026-78653-z",
+      "title": "Light-powered photosynthetic living actuator",
+      "date": "2026-10-22",
+      "venue": "Nature Communications",
+      "tier": "tier2",
+      "route": "device_experiment",
+      "url": "https://www.nature.com/articles/s41467-026-78653-z"
+    },
+    {
+      "doi": "10.1126/sciadv.aei8832",
+      "title": "Fluid-driven robotic micromanipulation for assembloid fabrication",
+      "date": "2026-10-30",
+      "venue": "Science Advances",
+      "tier": "tier2",
+      "route": "platform_task",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13721994/"
+    },
+    {
+      "doi": "10.1126/sciadv.aei0002",
+      "title": "Bioinspired supramolecular thermistor for resolving subtle temperature variations",
+      "date": "2026-10-14",
+      "venue": "Science Advances",
+      "tier": "tier2",
+      "route": "platform_task",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13665936/"
+    },
+    {
+      "doi": "10.1038/s41467-026-71572-z",
+      "title": "Flexible, large-area, recyclable, decoupled dual sensing of temperature and pressure enabled by mechanically-electrically hybrid networks",
+      "date": "2026-04-13",
+      "venue": "Nature Communications",
+      "tier": "tier2",
+      "route": "platform_task",
+      "url": "https://www.nature.com/articles/s41467-026-71572-z"
+    },
+    {
+      "doi": "10.1038/s41467-025-68139-9",
+      "title": "Perpendicular neuromorphic channels facilitate lateral inhibition for tactile location",
+      "date": "2026-01-07",
+      "venue": "Nature Communications",
+      "tier": "tier2",
+      "route": "platform_task",
+      "url": "https://www.nature.com/articles/s41467-025-68139-9"
+    },
+    {
+      "doi": "10.1038/s41467-026-68858-7",
+      "title": "Bioinspired spiking architecture enables energy constrained touch encoding",
+      "date": "2026-01-28",
+      "venue": "Nature Communications",
+      "tier": "tier2",
+      "route": "platform_task",
+      "url": "https://www.nature.com/articles/s41467-026-68858-7"
+    },
+    {
+      "doi": "10.1126/sciadv.aed7511",
+      "title": "Predictive processing as a scalable computational principle for embodied multitask intelligence",
+      "date": "2026-08-14",
+      "venue": "Science Advances",
+      "tier": "tier2",
+      "route": "platform_task",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13475615/"
+    },
+    {
+      "doi": "10.1126/sciadv.aed2516",
+      "title": "Armadillo-inspired active morphing skeletons for soft machines",
+      "date": "2026-05-27",
+      "venue": "Science Advances",
+      "tier": "tier2",
+      "route": "platform_task",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13215205/"
+    },
+    {
+      "doi": "10.1038/s41467-026-73745-2",
+      "title": "A self-powered spherical compound eye with 8 ns-motion response for source-constrained drones",
+      "date": "2026-05-26",
+      "venue": "Nature Communications",
+      "tier": "tier2",
+      "route": "platform_task",
+      "url": "https://www.nature.com/articles/s41467-026-73745-2"
+    },
+    {
+      "doi": "10.1038/s41467-026-68753-1",
+      "title": "Training tactile sensors to learn force sensing from each other",
+      "date": "2026-01-28",
+      "venue": "Nature Communications",
+      "tier": "tier2",
+      "route": "platform_task",
+      "url": "https://www.nature.com/articles/s41467-026-68753-1"
+    },
+    {
+      "doi": "10.1038/s41467-025-68131-3",
+      "title": "Universal modulus-free transfer of scalable laser-induced graphene for electronic skins",
+      "date": "2026-01-10",
+      "venue": "Nature Communications",
+      "tier": "tier2",
+      "route": "sensor_task",
+      "url": "https://www.nature.com/articles/s41467-025-68131-3"
+    },
+    {
+      "doi": "10.1126/sciadv.aec3673",
+      "title": "Continuum tactile sensing via an amplified liquid metal interface",
+      "date": "2026-04-29",
+      "venue": "Science Advances",
+      "tier": "tier2",
+      "route": "platform_task",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13127571/"
+    },
+    {
+      "doi": "10.1126/sciadv.aef2576",
+      "title": "Assessing pedestrian responses to autonomous and personal mobility robots in crowded public spaces",
+      "date": "2026-08-05",
+      "venue": "Science Advances",
+      "tier": "tier2",
+      "route": "platform_task",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13440412/"
+    },
+    {
+      "doi": "10.1126/sciadv.aeh2779",
+      "title": "Geometry-controlled instability pathway selection in elastic helices enables fast, efficient robotic locomotion",
+      "date": "2026-09-18",
+      "venue": "Science Advances",
+      "tier": "tier2",
+      "route": "platform_task",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13588192/"
+    },
+    {
+      "doi": "10.1038/s43588-025-00924-4",
+      "title": "MATTERIX: toward a digital twin for robotics-assisted chemistry laboratory automation",
+      "date": "2025-12-31",
+      "venue": "Nature Computational Science",
+      "tier": "tier2",
+      "route": "platform_task",
+      "url": "https://www.nature.com/articles/s43588-025-00924-4"
+    },
+    {
+      "doi": "10.1038/s41467-026-78044-4",
+      "title": "WeedNet: a foundation model-based global-to-local AI approach for weed species identification and classification",
+      "date": "2026-09-30",
+      "venue": "Nature Communications",
+      "tier": "tier2",
+      "route": "platform_task",
+      "url": "https://www.nature.com/articles/s41467-026-78044-4"
+    },
+    {
+      "doi": "10.1126/sciadv.aeg1614",
+      "title": "FaBrick: An actuated fabric building platform for constructing scalable and versatile soft robots",
+      "date": "2026-09-23",
+      "venue": "Science Advances",
+      "tier": "tier2",
+      "route": "platform_task",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13600249/"
+    },
+    {
+      "doi": "10.1038/s41467-026-77661-3",
+      "title": "Autonomous robotic operation controlled by wave-based neuromorphic hardware",
+      "date": "2026-09-10",
+      "venue": "Nature Communications",
+      "tier": "tier2",
+      "route": "platform_task",
+      "url": "https://www.nature.com/articles/s41467-026-77661-3"
+    }
+  ]
+}
