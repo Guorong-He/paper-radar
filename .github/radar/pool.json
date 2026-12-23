@@ -13,15 +13,6 @@
       "url": "https://www.nature.com/articles/s41592-026-03312-6"
     },
     {
-      "doi": "10.1126/scirobotics.aec8218",
-      "title": "Fast Feature Field (F 3 ): A general predictive representation of events for robot perception",
-      "date": "2026-10-14",
-      "venue": "Science Robotics",
-      "tier": "tier1",
-      "route": "platform_task",
-      "url": "https://doi.org/10.1126/scirobotics.aec8218"
-    },
-    {
       "doi": "10.1038/s42256-026-01320-x",
       "title": "Exploring nonlinear body oscillations for natural quadruped gaits",
       "date": "2026-11-27",
@@ -83,15 +74,6 @@
       "tier": "tier1",
       "route": "platform_task",
       "url": "https://www.nature.com/articles/s41586-026-11102-5"
-    },
-    {
-      "doi": "10.1126/scirobotics.ady2869",
-      "title": "Visual-tactile pretraining and online multitask learning for humanlike manipulation dexterity",
-      "date": "2026-01-28",
-      "venue": "Science Robotics",
-      "tier": "tier1",
-      "route": "platform_task",
-      "url": "https://doi.org/10.1126/scirobotics.ady2869"
     },
     {
       "doi": "10.1126/scirobotics.ads6790",
@@ -328,6 +310,24 @@
       "url": "https://doi.org/10.1126/scirobotics.aed1470"
     },
     {
+      "doi": "10.1038/s41586-025-09650-3",
+      "title": "Ultrasound-driven programmable artificial muscles",
+      "date": "2025-10-29",
+      "venue": "Nature",
+      "tier": "tier1",
+      "route": "platform_task",
+      "url": "https://www.nature.com/articles/s41586-025-09650-3"
+    },
+    {
+      "doi": "10.1126/scirobotics.adw8905",
+      "title": "Bioinspired photoresponsive soft robotic lens",
+      "date": "2025-10-22",
+      "venue": "Science Robotics",
+      "tier": "tier1",
+      "route": "platform_task",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13049599/"
+    },
+    {
       "doi": "10.1126/sciadv.aej0055",
       "title": "Mechanics-tailored optical fiber knots enable cross-talk-suppressed intelligent tactile interfaces",
       "date": "2026-12-09",
@@ -472,15 +472,6 @@
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13826960/"
     },
     {
-      "doi": "10.1038/s41467-026-80002-z",
-      "title": "Author Correction: Ultraflexible photoelectrical impedance tomography-based imager for 3-axis robotic tactile sensing",
-      "date": "2026-12-03",
-      "venue": "Nature Communications",
-      "tier": "tier2",
-      "route": "platform_task",
-      "url": "https://www.nature.com/articles/s41467-026-80002-z"
-    },
-    {
       "doi": "10.1038/s41467-026-79348-1",
       "title": "4D printing of multi-state pH-responsive microstructures",
       "date": "2026-11-18",
@@ -542,15 +533,6 @@
       "tier": "tier2",
       "route": "platform_task",
       "url": "https://www.nature.com/articles/s41467-026-68858-7"
-    },
-    {
-      "doi": "10.1126/sciadv.aed7511",
-      "title": "Predictive processing as a scalable computational principle for embodied multitask intelligence",
-      "date": "2026-08-14",
-      "venue": "Science Advances",
-      "tier": "tier2",
-      "route": "platform_task",
-      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13475615/"
     },
     {
       "doi": "10.1126/sciadv.aed2516",
@@ -650,6 +632,24 @@
       "tier": "tier2",
       "route": "platform_task",
       "url": "https://www.nature.com/articles/s41467-026-77661-3"
+    },
+    {
+      "doi": "10.1038/s41467-026-77391-6",
+      "title": "Dynamic coupling enables impulsive ejection in a hydrogel catapult",
+      "date": "2026-09-07",
+      "venue": "Nature Communications",
+      "tier": "tier2",
+      "route": "platform_task",
+      "url": "https://www.nature.com/articles/s41467-026-77391-6"
+    },
+    {
+      "doi": "10.1126/sciadv.aeh3751",
+      "title": "Light-tunable charge dynamics enable ultralow-power bidirectional lead-free perovskite synapses for intelligent vision",
+      "date": "2026-09-02",
+      "venue": "Science Advances",
+      "tier": "tier2",
+      "route": "platform_task",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13537266/"
     }
   ]
 }
