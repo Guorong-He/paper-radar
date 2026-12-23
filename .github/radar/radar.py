@@ -33,6 +33,7 @@ TODAY=datetime.now(ZoneInfo("Asia/Shanghai")).date()
 JOURNALS={s.casefold():s for s in PROFILE["preferred_venues"] if s not in PROFILE["conference_tracks"]}
 TOP=PROFILE['tier1_broad_venues']
 ALLOWED={"www.nature.com","nature.com","www.science.org","science.org","arxiv.org","europepmc.org",
+         "pmc-oa-opendata.s3.amazonaws.com","pmc-oa-opendata.s3.us-east-1.amazonaws.com",
          "www.ebi.ac.uk","pmc.ncbi.nlm.nih.gov","cdn.ncbi.nlm.nih.gov","www.ncbi.nlm.nih.gov",
          "media.springernature.com","static-content.springer-cdn.net","api.crossref.org",
          "researchsquare.com","assets-eu.researchsquare.com","openreview.net","proceedings.mlr.press",
@@ -250,6 +251,35 @@ def primary(item):
 def stable(p):
     return p.source+":"+p.source_id
 
+def pmc_source(url):
+    u=urlsplit(url)
+    if u.hostname=="pmc.ncbi.nlm.nih.gov":
+        m=re.fullmatch(r"/articles/(PMC\d+)/pdf/[^/]+\.pdf",u.path,re.I)
+        if m:return m[1].upper(),"1"
+    if u.hostname in ("pmc-oa-opendata.s3.amazonaws.com","pmc-oa-opendata.s3.us-east-1.amazonaws.com"):
+        m=re.fullmatch(r"/(PMC\d+)\.(\d+)/\1\.\2\.pdf",u.path)
+        require(m,"PMC main PDF path required")
+        return m[1],m[2]
+    return None
+
+def public_fulltext(p):
+    # Use PMC's open data distribution for automation. Viewer URLs may serve
+    # an HTML page with status 200. Bind PDF and artwork to the same version.
+    source=pmc_source(p.pdf_url)
+    if source:
+        pmc,num=source
+        prefix=f"https://pmc-oa-opendata.s3.amazonaws.com/{pmc}.{num}/"
+        base=prefix+f"{pmc}.{num}"
+        meta=json.loads(download(base+".json",1_000_000))
+        require(meta["pmcid"]==pmc and str(meta["version"])==num and normalize(meta["doi"])==p.doi,
+                "PMC version or DOI mismatch")
+        require(not meta.get("is_retracted",False),"retracted PMC item")
+        p.pdf_url=base+".pdf"
+        if re.fullmatch(r"10\.1126/sciadv\.[a-z0-9]+",p.doi):
+            p.raw["pmc_figure"]=prefix+p.doi.split("/")[1]+"-f1.webp"
+        print("Matched PMC open data",pmc,"version",num)
+    return download(p.pdf_url)
+
 def pdf_text(p, data):
     require(data.lstrip().startswith(b"%PDF"),"not a PDF")
     pdf=PdfReader(BytesIO(data))
@@ -266,7 +296,16 @@ def pdf_text(p, data):
 def figure(p,item,data,pages):
     target=Path("output/figures")/(hashlib.sha256(stable(p).encode()).hexdigest()[:24]+"_fig1.png")
     target.parent.mkdir(parents=True,exist_ok=True)
-    if item.get('crop'):
+    original=p.raw.get("pmc_figure")
+    if original:
+        try:
+            with Image.open(BytesIO(download(original,15_000_000))) as img:
+                img.convert("RGB").save(target)
+            print("Verified standalone Figure 1 from PMC")
+        except Exception:
+            require(item.get("crop"),"PMC Figure 1 unavailable and missing PDF crop")
+            original=None
+    if not original and item.get('crop'):
         import pypdfium2
         idx=item["figure_page"]-1
         require(0<=idx<len(pages) and re.search(r"(?im)^\s*(Fig\.?|Figure)\s*1\s*[:.|]",pages[idx]),"wrong Figure 1 page")
@@ -279,7 +318,7 @@ def figure(p,item,data,pages):
         image.crop((round(x0*w),round(y0*h),round(x1*w),round(y1*h))).convert("RGB").save(target)
         page.close()
         doc.close()
-    else:
+    elif not original:
         for url in publisher_figure_candidates(p,1):
             try:
                 with Image.open(BytesIO(download(url,15_000_000))) as im:
@@ -305,7 +344,7 @@ def load_entry(row):
     p=primary(row)
     require(safe(p.pdf_url) and not re.search('(?i)(token|password|signature|secret|x-amz-)=',p.pdf_url),"public PDF required")
     require(allowed_publication(p.venue,p.source,PROFILE),"unapproved venue")
-    data=download(p.pdf_url)
+    data=public_fulltext(p)
     p.fulltext,p.key_figure_caption,pages=pdf_text(p,data)
     if not p.abstract or not candidate_audit(p,PROFILE)['accepted']:
         p.abstract=strip(p.abstract+" "+p.fulltext[:3500])
