@@ -455,7 +455,7 @@ def render_digest_page(items, analyses_by_paper_id, paper_id_fn, issue_date: dat
                 "analysis": analysis.__dict__,
             }
         )
-    data_json = json.dumps(serializable, ensure_ascii=False)
+    data_json = json.dumps(serializable, ensure_ascii=False).replace("<", "\\u003c")
     return f"""<!doctype html>
 <html lang="zh-CN">
 <head>

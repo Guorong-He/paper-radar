@@ -53,21 +53,27 @@ def save(p, data):
     f.parent.mkdir(parents=True,exist_ok=True)
     f.write_text(json.dumps(data,ensure_ascii=False,indent=2)+"\n")
 
-def safe(url):
+def safe(url, transit=False):
     u=urlsplit(url)
-    return u.scheme=="https" and u.hostname in ALLOWED and not (u.username or u.password or u.port) and not re.search(r"[<>\\\s]",url)
+    allowed=u.hostname in ALLOWED or (transit and u.hostname=="idp.nature.com" and u.path in ("/authorize","/transit"))
+    return u.scheme=="https" and allowed and not (u.username or u.password or u.port) and not re.search(r"[<>\\\s]",url)
 
 def download(url,limit=110_000_000):
     require(safe(url),"unapproved source")
-    for n in range(2):
+    with requests.Session() as session:
+        return fetch(session,url,limit)
+
+def fetch(session,url,limit):
+    for n in range(3):
         try:
             current=url
-            for redirect in range(5):
-                require(safe(current),"unapproved redirect")
-                with requests.get(current,headers={"User-Agent":"PaperRadar/2.0 (public research digest)"},stream=True,timeout=(7,24),allow_redirects=False) as r:
+            for redirect in range(7):
+                require(safe(current,transit=urlsplit(url).hostname in ("www.nature.com","nature.com")),"unapproved redirect")
+                with session.get(current,headers={"User-Agent":"PaperRadar/2.0 (public research digest)"},stream=True,timeout=(7,30),allow_redirects=False) as r:
                     if r.is_redirect:
                         current=urljoin(current,r.headers['Location'])
                         continue
+                    require(safe(current),"intermediate host returned content")
                     r.raise_for_status()
                     data=bytearray()
                     for block in r.iter_content(65536):
@@ -76,9 +82,9 @@ def download(url,limit=110_000_000):
                     return bytes(data)
             raise ValueError("redirect limit")
         except requests.RequestException as exc:
-            if n or getattr(exc.response,'status_code',0) in (401,403,404):
-                raise
-            time.sleep(2)
+            if n==2 or getattr(exc.response,'status_code',0) in (401,403,404):
+                raise ValueError(f"fetch failed {urlsplit(url).hostname} {getattr(exc.response,'status_code',0)}") from None
+            time.sleep(3**(1+n))
     raise ValueError("download failed")
 
 def key(s):
@@ -105,6 +111,12 @@ def history(day):
         for row in data if isinstance(data,list) else data['papers']:
             past.update(identities(row))
     return past
+
+def blocked(ids):
+    return any(hashlib.sha256(s.encode()).hexdigest() in PROFILE.get("archive_blocklist",[]) for s in ids)
+
+def nonresearch(title):
+    return re.match(r"(?i)^(?:(?:author |publisher )?correction\b|editorial\b|retraction\b|review\b|erratum\b|perspective:|expression of concern\b)",title.strip())
 
 def target():
     sunday=TODAY+timedelta(days=6-TODAY.weekday())
@@ -157,7 +169,7 @@ def discover(day):
                 continue
             title=strip(row.get("title","")).rstrip(".")
             when=date.fromisoformat(row.get('firstPublicationDate') or '1970-01-01')
-            if not title or not day-timedelta(days=1095)<=when<=TODAY or {doi,key(title)} & old:
+            if not title or nonresearch(title) or not day-timedelta(days=1095)<=when<=TODAY or {doi,key(title)} & old or blocked({doi,key(title)}):
                 continue
             p=Paper("crossref",doi,title,strip(row.get("abstractText","")),[],when,venue=venue,doi=doi)
             if not candidate_audit(p,PROFILE)["accepted"]:
@@ -219,7 +231,7 @@ def primary(item):
     parts=(cr.get("published-online") or cr.get('published') or cr.get('published-print'))['date-parts'][0]
     require(len(parts)==3,"missing publication date")
     title=strip(cr["title"][0])
-    require(not re.match(r"(?i)(correction|editorial|retraction|review:|erratum|perspective:)",title),"non-primary article")
+    require(not nonresearch(title),"non-primary article")
     authors=[(a.get('given','')+' '+a.get('family',a.get('name',''))).strip() for a in cr.get('author',[])]
     return Paper('crossref',doi,title,strip(cr.get('abstract','')),authors,date(*parts),venue=venue,doi=doi,
                  url='https://doi.org/'+doi,pdf_url=item["fulltext_url"])
@@ -309,7 +321,7 @@ def edit(day,path):
     for item in doc["papers"]:
         p,a,category=load_entry(item)
         ids=identities({"title":p.title,"doi":p.doi,"paper_id":stable(p),"pdf_url":p.pdf_url})
-        require(not seen.intersection(ids),"duplicate")
+        require(not seen.intersection(ids) and not blocked(ids),"duplicate")
         seen.update(ids)
         require(day-timedelta(days=1095)<=p.published_at<=min(day,TODAY),"date out of range")
         if (day-p.published_at).days>90:
