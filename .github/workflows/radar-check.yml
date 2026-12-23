@@ -4,9 +4,10 @@ on:
     branches: [main]
     paths: ['.github/workflows/radar-check.yml']
   workflow_dispatch:
+  schedule:
+    - cron: "33 22 * * 6"
 permissions:
   contents: read
-  models: read
 jobs:
   verify:
     runs-on: ubuntu-latest
@@ -25,6 +26,7 @@ jobs:
           issue = json.loads(get(base+"manifest.json"))["issue_date"]
           root = base+"issues/"+issue+"/"
           papers = json.loads(get(root+"research_packet.json"))
+          assert json.loads(get(base+"latest/research_packet.json")) == papers
           assert len(papers)==6 and len({p["title"] for p in papers})==6
           for p in papers:
               file = p["key_figure_path"]
@@ -49,9 +51,3 @@ jobs:
           assert "learning-augmented robotic automation" in content[:2200].lower() and re.search(r"Fig\.?\s*1",content)
           print("Primary PDF title and Figure 1 anchor OK", len(pdf.pages),"pages")
           PY
-      - name: Check access to the model catalog
-        if: always()
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          curl -fsS --max-time 20 -H "Authorization: Bearer $GH_TOKEN" https://models.github.ai/catalog/models | python3 -c 'import json,sys;print([m["id"] for m in json.load(sys.stdin) if m["id"].startswith("openai/")][:20])'
